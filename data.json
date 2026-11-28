@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-11-28T14:00:09.238723",
-  "generado_en_epoch": 1795892409,
+  "generado_en": "2026-11-28T14:00:27.197856",
+  "generado_en_epoch": 1795892427,
   "dias": [
     {
       "fecha": "2026-11-28",
@@ -15,7 +15,7 @@
         {
           "canal": "0",
           "clase": "sin_identificar",
-          "unidades": 12
+          "unidades": 16
         }
       ],
       "despachos": [
@@ -242,6 +242,20 @@
           "planta_fuente": "color",
           "gap_anterior_seg": 35212.5,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-11-28T14:00:10.974192",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 17126.9,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
@@ -262,8 +276,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 3,
-          "bloques": 12
+          "despachos": 4,
+          "bloques": 16
         }
       ],
       "por_clase": [
@@ -276,8 +290,8 @@
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 2,
-          "bloques": 8
+          "despachos": 3,
+          "bloques": 12
         }
       ],
       "anomalia": {
@@ -285,7 +299,7 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 840,
+        "minutos_cubiertos": 841,
         "minutos_esperados": 840,
         "porcentaje": 100.0,
         "huecos": []
@@ -57544,7 +57558,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-11-28T13:50:17.186890"
+        "actualizado_en": "2026-11-28T14:00:17.545112"
       },
       "mantenimiento": {
         "ok": true,

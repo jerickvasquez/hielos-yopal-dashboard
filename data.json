@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-11-29T04:10:08.582771",
-  "generado_en_epoch": 1795943408,
+  "generado_en": "2026-11-29T04:12:40.714277",
+  "generado_en_epoch": 1795943560,
   "dias": [
     {
       "fecha": "2026-11-29",
@@ -11,6 +11,11 @@
           "canal": "0",
           "clase": "bloque_pequeno",
           "unidades": 8
+        },
+        {
+          "canal": "0",
+          "clase": "sin_identificar",
+          "unidades": 4
         }
       ],
       "despachos": [
@@ -41,6 +46,20 @@
           "planta_fuente": null,
           "gap_anterior_seg": 205.1,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-11-29T04:12:28.885585",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": true,
+          "motivo_revision": "madrugada",
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [],
@@ -50,8 +69,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 250,
-        "minutos_esperados": 250,
+        "minutos_cubiertos": 253,
+        "minutos_esperados": 252,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -58141,8 +58160,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-11-29T04:09:40.155568",
-        "fraccion_baja_confianza_reciente": 0.005
+        "ultimo_heartbeat": "2026-11-29T04:12:10.884964",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -58162,7 +58181,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-11-29T04:09:00.758462"
+        "actualizado_en": "2026-11-29T04:10:17.218349"
       },
       "mantenimiento": {
         "ok": true,
@@ -58176,8 +58195,8 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "995 clips disponibles en la pagina (1 nuevos). Espacio: 7.6 de 9 GB.",
-        "actualizado_en": "2026-11-29T04:07:09.686311"
+        "mensaje": "996 clips disponibles en la pagina (1 nuevos). Espacio: 7.6 de 9 GB.",
+        "actualizado_en": "2026-11-29T04:10:27.510915"
       },
       "vigia": {
         "ok": true,
@@ -58198,7 +58217,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-11-29T04:05:36"
+        "actualizado_en": "2026-11-29T04:10:36"
       }
     }
   }

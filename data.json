@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-11-28T22:53:15.611412",
-  "generado_en_epoch": 1795924395,
+  "generado_en": "2026-11-28T23:00:10.917760",
+  "generado_en_epoch": 1795924810,
   "dias": [
     {
       "fecha": "2026-11-28",
@@ -9,13 +9,18 @@
       "consolidado": [
         {
           "canal": "0",
+          "clase": "bloque_grande",
+          "unidades": 4
+        },
+        {
+          "canal": "0",
           "clase": "bloque_pequeno",
           "unidades": 92
         },
         {
           "canal": "0",
           "clase": "sin_identificar",
-          "unidades": 40
+          "unidades": 36
         }
       ],
       "despachos": [
@@ -469,16 +474,16 @@
         },
         {
           "hora": "2026-11-28T22:53:04.083186",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "clase": "bloque_grande",
+          "planta": "4",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
-          "gap_anterior_seg": 1434.9,
+          "planta_fuente": "color",
+          "gap_anterior_seg": null,
           "gap_sospechoso": false
         }
       ],
@@ -499,12 +504,23 @@
           "bloques": 20
         },
         {
+          "planta": "4",
+          "despachos": 1,
+          "bloques": 4
+        },
+        {
           "planta": "desconocida",
-          "despachos": 10,
-          "bloques": 40
+          "despachos": 9,
+          "bloques": 36
         }
       ],
       "por_clase": [
+        {
+          "clase": "bloque_grande",
+          "etiqueta": "Grande",
+          "despachos": 1,
+          "bloques": 4
+        },
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
@@ -514,8 +530,8 @@
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 9,
-          "bloques": 36
+          "despachos": 8,
+          "bloques": 32
         }
       ],
       "anomalia": {
@@ -523,8 +539,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1373,
-        "minutos_esperados": 1373,
+        "minutos_cubiertos": 1380,
+        "minutos_esperados": 1380,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -57761,7 +57777,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-11-28T22:52:51.451416",
+        "ultimo_heartbeat": "2026-11-28T22:59:58.683478",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -57774,7 +57790,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 632.2,
+        "libre_gb": 632.1,
         "total_gb": 984.1,
         "mensaje": "632 GB libres de 984 GB."
       },
@@ -57782,7 +57798,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-11-28T22:50:15.688564"
+        "actualizado_en": "2026-11-28T22:53:23.747553"
       },
       "mantenimiento": {
         "ok": true,
@@ -57796,13 +57812,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "999 clips disponibles en la pagina (1 nuevos). Espacio: 7.6 de 9 GB.",
-        "actualizado_en": "2026-11-28T22:46:01.895057"
+        "mensaje": "1000 clips disponibles en la pagina (1 nuevos). Espacio: 7.7 de 9 GB.",
+        "actualizado_en": "2026-11-28T22:54:48.522829"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-11-28T22:50:03.342929"
+        "actualizado_en": "2026-11-28T23:00:05.767732"
       },
       "planilla": {
         "ok": true,
@@ -57818,7 +57834,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-11-28T22:49:50"
+        "actualizado_en": "2026-11-28T22:59:51"
       }
     }
   }

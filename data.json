@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-11-30T01:30:08.469675",
-  "generado_en_epoch": 1796020208,
+  "generado_en": "2026-11-30T01:32:54.219769",
+  "generado_en_epoch": 1796020374,
   "dias": [
     {
       "fecha": "2026-11-30",
@@ -11,6 +11,11 @@
           "canal": "0",
           "clase": "bloque_grande",
           "unidades": 32
+        },
+        {
+          "canal": "0",
+          "clase": "sin_identificar",
+          "unidades": 4
         }
       ],
       "despachos": [
@@ -125,6 +130,20 @@
           "planta_fuente": "color",
           "gap_anterior_seg": 917.5,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-11-30T01:32:41.281488",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": true,
+          "motivo_revision": "madrugada",
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [],
@@ -134,8 +153,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 90,
-        "minutos_esperados": 90,
+        "minutos_cubiertos": 93,
+        "minutos_esperados": 92,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -58711,7 +58730,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-11-30T01:29:52.768080",
+        "ultimo_heartbeat": "2026-11-30T01:32:24.398623",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -58724,7 +58743,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 627.8,
+        "libre_gb": 627.7,
         "total_gb": 984.1,
         "mensaje": "628 GB libres de 984 GB."
       },
@@ -58732,7 +58751,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-11-30T01:24:48.635750"
+        "actualizado_en": "2026-11-30T01:30:16.948236"
       },
       "mantenimiento": {
         "ok": true,

@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-11-30T00:50:07.995235",
-  "generado_en_epoch": 1796017807,
+  "generado_en": "2026-11-30T00:50:46.106741",
+  "generado_en_epoch": 1796017846,
   "dias": [
     {
       "fecha": "2026-11-30",
@@ -11,6 +11,11 @@
           "canal": "0",
           "clase": "bloque_grande",
           "unidades": 16
+        },
+        {
+          "canal": "0",
+          "clase": "sin_identificar",
+          "unidades": 4
         }
       ],
       "despachos": [
@@ -69,6 +74,20 @@
           "planta_fuente": "color",
           "gap_anterior_seg": 617.8,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-11-30T00:50:34.144004",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": true,
+          "motivo_revision": "madrugada",
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [],
@@ -78,7 +97,7 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 50,
+        "minutos_cubiertos": 51,
         "minutos_esperados": 50,
         "porcentaje": 100.0,
         "huecos": []
@@ -58682,7 +58701,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-11-30T00:43:34.391676"
+        "actualizado_en": "2026-11-30T00:50:16.558331"
       },
       "mantenimiento": {
         "ok": true,

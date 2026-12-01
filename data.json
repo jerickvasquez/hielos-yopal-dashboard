@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-01T11:50:07.145534",
-  "generado_en_epoch": 1796143807,
+  "generado_en": "2026-12-01T12:00:12.657842",
+  "generado_en_epoch": 1796144412,
   "dias": [
     {
       "fecha": "2026-12-01",
@@ -285,8 +285,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 706,
-        "minutos_esperados": 710,
+        "minutos_cubiertos": 716,
+        "minutos_esperados": 720,
         "porcentaje": 99.4,
         "huecos": []
       },
@@ -59669,16 +59669,16 @@
   ],
   "estado": {
     "dvr": {
-      "ok": true,
-      "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-01T10:00:04.161627"
+      "ok": false,
+      "mensaje": "ATENCION: la grabacion del DVR estaba APAGADA y se reactivo automaticamente (Enable=True, franjas activas 7/8). Alguien con acceso de admin la desactivo -- revisar el equipo.",
+      "verificado_en": "2026-12-01T12:00:04.535995"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-01T11:49:43.854146",
+        "ultimo_heartbeat": "2026-12-01T11:59:52.400844",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -59699,7 +59699,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-01T11:48:13.110532"
+        "actualizado_en": "2026-12-01T11:50:15.775175"
       },
       "mantenimiento": {
         "ok": true,
@@ -59719,7 +59719,7 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-01T11:50:02.684854"
+        "actualizado_en": "2026-12-01T12:00:04.709245"
       },
       "planilla": {
         "ok": true,
@@ -59735,7 +59735,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-01T11:48:13"
+        "actualizado_en": "2026-12-01T11:58:14"
       }
     }
   }

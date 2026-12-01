@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-11-30T22:18:01.314693",
-  "generado_en_epoch": 1796095081,
+  "generado_en": "2026-11-30T22:20:08.775952",
+  "generado_en_epoch": 1796095208,
   "dias": [
     {
       "fecha": "2026-11-30",
@@ -715,10 +715,10 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_sin_confirmar",
           "planta_deducida": false,
           "planta_fuente": null,
           "gap_anterior_seg": 25373.7,
@@ -766,27 +766,25 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1338,
-        "minutos_esperados": 1338,
+        "minutos_cubiertos": 1340,
+        "minutos_esperados": 1340,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "18 despacho(s) (72 bloques) que nadie anotó; 3 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso); 1 tanda(s) de noche/madrugada no se pueden verificar todavía (el conteo de noche está en ajuste); 3 despacho(s) de noche/madrugada sin anotar por revisar en video.",
+        "mensaje": "21 despacho(s) (84 bloques) que nadie anotó; 1 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso); 1 tanda(s) de noche/madrugada no se pueden verificar todavía (el conteo de noche está en ajuste); 3 despacho(s) de noche/madrugada sin anotar por revisar en video.",
         "reportado": 72,
-        "sistema": 196,
+        "sistema": 200,
         "tandas": 1,
         "tandas_ok": 0,
         "tandas_no_verificables": 1,
-        "despachos_sin_reportar": 24,
-        "bloques_sin_reportar": 96,
-        "sin_reportar_confirmados": 18,
-        "por_anotar": 3,
+        "despachos_sin_reportar": 25,
+        "bloques_sin_reportar": 100,
+        "sin_reportar_confirmados": 21,
+        "por_anotar": 1,
         "horas_por_anotar": [
-          "2026-11-30T19:02:10.233304",
-          "2026-11-30T19:13:47.447777",
-          "2026-11-30T19:20:08.009686"
+          "2026-11-30T22:17:49.342919"
         ],
         "errores_llenado": 0
       }
@@ -59347,8 +59345,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-11-30T22:17:30.473451",
-        "fraccion_baja_confianza_reciente": 0.0
+        "ultimo_heartbeat": "2026-11-30T22:19:41.360261",
+        "fraccion_baja_confianza_reciente": 0.005
       }
     ],
     "procesamiento_diario": {
@@ -59368,7 +59366,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-11-30T22:10:16.735023"
+        "actualizado_en": "2026-11-30T22:18:10.257731"
       },
       "mantenimiento": {
         "ok": true,
@@ -59382,18 +59380,18 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "1028 clips disponibles en la pagina (0 nuevos). Espacio: 8.0 de 9 GB.",
-        "actualizado_en": "2026-11-30T21:40:08.594253"
+        "mensaje": "1029 clips disponibles en la pagina (1 nuevos). Espacio: 8.0 de 9 GB.",
+        "actualizado_en": "2026-11-30T22:19:32.014797"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-11-30T22:10:03.681546"
+        "actualizado_en": "2026-11-30T22:20:04.081850"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 182 tandas anotadas, 30 fila(s) mal llenadas.",
-        "actualizado_en": "2026-11-30T21:20:06.276824"
+        "actualizado_en": "2026-11-30T22:20:05.902530"
       },
       "atribucion": {
         "ok": true,

@@ -1,7 +1,27 @@
 {
-  "generado_en": "2026-12-01T23:50:07.274290",
-  "generado_en_epoch": 1796187007,
+  "generado_en": "2026-12-02T00:00:14.120591",
+  "generado_en_epoch": 1796187614,
   "dias": [
+    {
+      "fecha": "2026-12-02",
+      "conteo_real": true,
+      "metodo": "presencia",
+      "consolidado": [],
+      "despachos": [],
+      "por_planta": [],
+      "por_clase": [],
+      "anomalia": {
+        "es_anomalia": false,
+        "motivo": "El dia sigue en curso: se compara cuando termine."
+      },
+      "cobertura": {
+        "minutos_cubiertos": 1,
+        "minutos_esperados": 0,
+        "porcentaje": null,
+        "huecos": []
+      },
+      "validacion": null
+    },
     {
       "fecha": "2026-12-01",
       "conteo_real": true,
@@ -506,12 +526,12 @@
       ],
       "anomalia": {
         "es_anomalia": false,
-        "motivo": "El dia sigue en curso: se compara cuando termine."
+        "motivo": "Dentro del rango habitual (122.4 +/- 39.2)."
       },
       "cobertura": {
-        "minutos_cubiertos": 1427,
-        "minutos_esperados": 1430,
-        "porcentaje": 99.8,
+        "minutos_cubiertos": 1436,
+        "minutos_esperados": 1440,
+        "porcentaje": 99.7,
         "huecos": []
       },
       "validacion": {
@@ -59896,15 +59916,15 @@
     "dvr": {
       "ok": true,
       "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-01T22:00:04.300191"
+      "verificado_en": "2026-12-02T00:00:04.992305"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-01T23:50:02.363507",
-        "fraccion_baja_confianza_reciente": 0.02
+        "ultimo_heartbeat": "2026-12-02T00:00:07.632961",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -59924,7 +59944,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-01T23:40:17.131975"
+        "actualizado_en": "2026-12-01T23:50:16.489443"
       },
       "mantenimiento": {
         "ok": true,
@@ -59944,7 +59964,7 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-01T23:50:02.811895"
+        "actualizado_en": "2026-12-02T00:00:05.211700"
       },
       "planilla": {
         "ok": true,
@@ -59960,7 +59980,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-01T23:49:02"
+        "actualizado_en": "2026-12-01T23:59:03"
       }
     }
   }

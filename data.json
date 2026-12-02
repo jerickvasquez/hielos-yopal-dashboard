@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-02T04:00:09.772838",
-  "generado_en_epoch": 1796202009,
+  "generado_en": "2026-12-02T04:06:15.269309",
+  "generado_en_epoch": 1796202375,
   "dias": [
     {
       "fecha": "2026-12-02",
@@ -15,7 +15,7 @@
         {
           "canal": "0",
           "clase": "sin_identificar",
-          "unidades": 4
+          "unidades": 8
         }
       ],
       "despachos": [
@@ -60,6 +60,20 @@
           "planta_fuente": "color",
           "gap_anterior_seg": null,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-02T04:06:03.529979",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": true,
+          "motivo_revision": "madrugada",
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 11516.9,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [],
@@ -69,8 +83,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 241,
-        "minutos_esperados": 240,
+        "minutos_cubiertos": 246,
+        "minutos_esperados": 246,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -59987,7 +60001,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-02T04:00:02.626175",
+        "ultimo_heartbeat": "2026-12-02T04:05:35.536604",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -60008,7 +60022,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-02T03:50:17.190743"
+        "actualizado_en": "2026-12-02T04:00:19.066268"
       },
       "mantenimiento": {
         "ok": true,
@@ -60044,7 +60058,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-02T03:59:39"
+        "actualizado_en": "2026-12-02T04:04:39"
       }
     }
   }

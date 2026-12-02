@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-02T13:23:59.886109",
-  "generado_en_epoch": 1796235839,
+  "generado_en": "2026-12-02T13:30:07.410957",
+  "generado_en_epoch": 1796236207,
   "dias": [
     {
       "fecha": "2026-12-02",
@@ -15,12 +15,12 @@
         {
           "canal": "0",
           "clase": "bloque_pequeno",
-          "unidades": 48
+          "unidades": 52
         },
         {
           "canal": "0",
           "clase": "sin_identificar",
-          "unidades": 56
+          "unidades": 52
         }
       ],
       "despachos": [
@@ -558,16 +558,16 @@
         },
         {
           "hora": "2026-12-02T13:23:48.220397",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "clase": "bloque_pequeno",
+          "planta": "2",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
-          "gap_anterior_seg": 206.5,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 32449.0,
           "gap_sospechoso": false
         }
       ],
@@ -576,6 +576,11 @@
           "planta": "1",
           "despachos": 2,
           "bloques": 8
+        },
+        {
+          "planta": "2",
+          "despachos": 1,
+          "bloques": 4
         },
         {
           "planta": "3",
@@ -589,8 +594,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 13,
-          "bloques": 52
+          "despachos": 12,
+          "bloques": 48
         }
       ],
       "por_clase": [
@@ -603,14 +608,14 @@
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
-          "despachos": 6,
-          "bloques": 24
+          "despachos": 7,
+          "bloques": 28
         },
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 12,
-          "bloques": 48
+          "despachos": 11,
+          "bloques": 44
         }
       ],
       "anomalia": {
@@ -618,8 +623,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 804,
-        "minutos_esperados": 803,
+        "minutos_cubiertos": 810,
+        "minutos_esperados": 810,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -60540,8 +60545,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-02T13:23:46.588358",
-        "fraccion_baja_confianza_reciente": 0.005
+        "ultimo_heartbeat": "2026-12-02T13:29:50.198673",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -60555,13 +60560,13 @@
         "ok": true,
         "libre_gb": 616.5,
         "total_gb": 984.1,
-        "mensaje": "617 GB libres de 984 GB."
+        "mensaje": "616 GB libres de 984 GB."
       },
       "publicacion": {
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-02T13:20:43.816869"
+        "actualizado_en": "2026-12-02T13:24:09.862856"
       },
       "mantenimiento": {
         "ok": true,
@@ -60575,13 +60580,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "1059 clips disponibles en la pagina (1 nuevos). Espacio: 8.2 de 9 GB.",
-        "actualizado_en": "2026-12-02T13:22:01.459663"
+        "mensaje": "1060 clips disponibles en la pagina (1 nuevos). Espacio: 8.2 de 9 GB.",
+        "actualizado_en": "2026-12-02T13:25:45.550094"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-02T13:20:03.490367"
+        "actualizado_en": "2026-12-02T13:30:02.858954"
       },
       "planilla": {
         "ok": true,
@@ -60597,7 +60602,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-02T13:20:59"
+        "actualizado_en": "2026-12-02T13:25:59"
       }
     }
   }

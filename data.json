@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-02T20:17:20.305600",
-  "generado_en_epoch": 1796260640,
+  "generado_en": "2026-12-02T20:20:08.074175",
+  "generado_en_epoch": 1796260808,
   "dias": [
     {
       "fecha": "2026-12-02",
@@ -589,7 +589,7 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
           "tamano": "sin_dato",
@@ -651,24 +651,26 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1218,
-        "minutos_esperados": 1217,
+        "minutos_cubiertos": 1220,
+        "minutos_esperados": 1220,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
         "estado": "sin_registro",
-        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 160 bloques.",
+        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 164 bloques.",
         "reportado": 0,
-        "sistema": 160,
+        "sistema": 164,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 40,
-        "bloques_sin_reportar": 160,
+        "despachos_sin_reportar": 41,
+        "bloques_sin_reportar": 164,
         "sin_reportar_confirmados": 32,
-        "por_anotar": 0,
-        "horas_por_anotar": [],
+        "por_anotar": 1,
+        "horas_por_anotar": [
+          "2026-12-02T20:17:12.010695"
+        ],
         "errores_llenado": 0
       }
     },
@@ -60569,8 +60571,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-02T20:17:11.959488",
-        "fraccion_baja_confianza_reciente": 0.125
+        "ultimo_heartbeat": "2026-12-02T20:19:43.521424",
+        "fraccion_baja_confianza_reciente": 0.225
       }
     ],
     "procesamiento_diario": {
@@ -60590,7 +60592,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-02T20:10:15.887670"
+        "actualizado_en": "2026-12-02T20:17:28.501118"
       },
       "mantenimiento": {
         "ok": true,
@@ -60604,18 +60606,18 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "1061 clips disponibles en la pagina (0 nuevos). Espacio: 8.2 de 9 GB.",
-        "actualizado_en": "2026-12-02T19:40:09.426627"
+        "mensaje": "1062 clips disponibles en la pagina (1 nuevos). Espacio: 8.2 de 9 GB.",
+        "actualizado_en": "2026-12-02T20:18:39.413595"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-02T20:10:02.979347"
+        "actualizado_en": "2026-12-02T20:20:03.501229"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 182 tandas anotadas, 42 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-02T19:20:05.822213"
+        "actualizado_en": "2026-12-02T20:20:05.540383"
       },
       "atribucion": {
         "ok": true,

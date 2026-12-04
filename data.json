@@ -1,7 +1,27 @@
 {
-  "generado_en": "2026-12-03T23:50:07.529104",
-  "generado_en_epoch": 1796359807,
+  "generado_en": "2026-12-04T00:00:13.343534",
+  "generado_en_epoch": 1796360413,
   "dias": [
+    {
+      "fecha": "2026-12-04",
+      "conteo_real": true,
+      "metodo": "presencia",
+      "consolidado": [],
+      "despachos": [],
+      "por_planta": [],
+      "por_clase": [],
+      "anomalia": {
+        "es_anomalia": false,
+        "motivo": "El dia sigue en curso: se compara cuando termine."
+      },
+      "cobertura": {
+        "minutos_cubiertos": 0,
+        "minutos_esperados": 0,
+        "porcentaje": null,
+        "huecos": []
+      },
+      "validacion": null
+    },
     {
       "fecha": "2026-12-03",
       "conteo_real": true,
@@ -64,12 +84,12 @@
         }
       ],
       "anomalia": {
-        "es_anomalia": false,
-        "motivo": "El dia sigue en curso: se compara cuando termine."
+        "es_anomalia": true,
+        "motivo": "Total de hoy (4) muy por debajo del promedio de los ultimos 30 dias con datos (124.8 +/- 37.8, z=-3.20)."
       },
       "cobertura": {
-        "minutos_cubiertos": 1430,
-        "minutos_esperados": 1430,
+        "minutos_cubiertos": 1440,
+        "minutos_esperados": 1440,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -60663,15 +60683,15 @@
     "dvr": {
       "ok": true,
       "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-03T22:00:04.137860"
+      "verificado_en": "2026-12-04T00:00:05.673957"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-03T23:49:45.794867",
-        "fraccion_baja_confianza_reciente": 0.035
+        "ultimo_heartbeat": "2026-12-03T23:59:52.633054",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -60691,7 +60711,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-03T23:40:16.712883"
+        "actualizado_en": "2026-12-03T23:50:16.907470"
       },
       "mantenimiento": {
         "ok": true,
@@ -60711,7 +60731,7 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-03T23:50:03.020296"
+        "actualizado_en": "2026-12-04T00:00:05.890592"
       },
       "planilla": {
         "ok": true,
@@ -60727,7 +60747,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:56 del 02/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-03T23:48:07"
+        "actualizado_en": "2026-12-03T23:58:07"
       }
     }
   }

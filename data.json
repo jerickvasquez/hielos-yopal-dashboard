@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-04T15:50:07.254651",
-  "generado_en_epoch": 1796417407,
+  "generado_en": "2026-12-04T16:00:09.664890",
+  "generado_en_epoch": 1796418009,
   "dias": [
     {
       "fecha": "2026-12-04",
@@ -49,8 +49,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 946,
-        "minutos_esperados": 950,
+        "minutos_cubiertos": 956,
+        "minutos_esperados": 960,
         "porcentaje": 99.6,
         "huecos": []
       },
@@ -60729,16 +60729,16 @@
   ],
   "estado": {
     "dvr": {
-      "ok": true,
-      "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-04T14:00:04.047817"
+      "ok": false,
+      "mensaje": "ATENCION: la grabacion del DVR estaba APAGADA y se reactivo automaticamente (Enable=True, franjas activas 7/8). Alguien con acceso de admin la desactivo -- revisar el equipo.",
+      "verificado_en": "2026-12-04T16:00:04.547484"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-04T15:49:43.042439",
+        "ultimo_heartbeat": "2026-12-04T15:59:48.814388",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -60759,7 +60759,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-04T15:40:17.179679"
+        "actualizado_en": "2026-12-04T15:50:15.978120"
       },
       "mantenimiento": {
         "ok": true,
@@ -60779,7 +60779,7 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-04T15:50:02.800882"
+        "actualizado_en": "2026-12-04T16:00:04.166760"
       },
       "planilla": {
         "ok": true,
@@ -60795,7 +60795,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:35 del 04/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-04T15:45:26"
+        "actualizado_en": "2026-12-04T15:55:26"
       }
     }
   }

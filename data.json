@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-04T23:10:07.536304",
-  "generado_en_epoch": 1796443807,
+  "generado_en": "2026-12-04T23:20:08.401465",
+  "generado_en_epoch": 1796444408,
   "dias": [
     {
       "fecha": "2026-12-04",
@@ -79,24 +79,26 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1386,
-        "minutos_esperados": 1390,
+        "minutos_cubiertos": 1396,
+        "minutos_esperados": 1400,
         "porcentaje": 99.7,
         "huecos": []
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "1 despacho(s) (4 bloques) que nadie anotó; 4 fila(s) mal llenadas.",
+        "mensaje": "1 despacho(s) (4 bloques) que nadie anotó; 4 fila(s) mal llenadas; 1 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso).",
         "reportado": 0,
-        "sistema": 4,
+        "sistema": 8,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 1,
-        "bloques_sin_reportar": 4,
+        "despachos_sin_reportar": 2,
+        "bloques_sin_reportar": 8,
         "sin_reportar_confirmados": 1,
-        "por_anotar": 0,
-        "horas_por_anotar": [],
+        "por_anotar": 1,
+        "horas_por_anotar": [
+          "2026-12-04T22:35:38.384462"
+        ],
         "errores_llenado": 4
       }
     },
@@ -60768,8 +60770,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-04T23:09:47.774485",
-        "fraccion_baja_confianza_reciente": 0.13
+        "ultimo_heartbeat": "2026-12-04T23:19:52.763115",
+        "fraccion_baja_confianza_reciente": 0.21
       }
     ],
     "procesamiento_diario": {
@@ -60789,7 +60791,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-04T23:00:29.368333"
+        "actualizado_en": "2026-12-04T23:10:16.606838"
       },
       "mantenimiento": {
         "ok": true,
@@ -60809,12 +60811,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-04T23:10:02.990515"
+        "actualizado_en": "2026-12-04T23:20:03.740143"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 182 tandas anotadas, 52 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-04T22:20:05.859350"
+        "actualizado_en": "2026-12-04T23:20:05.519206"
       },
       "atribucion": {
         "ok": true,
@@ -60825,7 +60827,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:35 del 04/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-04T23:05:58"
+        "actualizado_en": "2026-12-04T23:15:59"
       }
     }
   }

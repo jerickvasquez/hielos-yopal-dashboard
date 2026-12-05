@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-05T02:50:07.552895",
-  "generado_en_epoch": 1796457007,
+  "generado_en": "2026-12-05T02:58:03.547243",
+  "generado_en_epoch": 1796457483,
   "dias": [
     {
       "fecha": "2026-12-05",
@@ -10,7 +10,7 @@
         {
           "canal": "0",
           "clase": "sin_identificar",
-          "unidades": 4
+          "unidades": 8
         }
       ],
       "despachos": [
@@ -27,6 +27,20 @@
           "planta_fuente": null,
           "gap_anterior_seg": null,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-05T02:57:55.646771",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": true,
+          "motivo_revision": "madrugada",
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 8361.5,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [],
@@ -36,8 +50,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 170,
-        "minutos_esperados": 170,
+        "minutos_cubiertos": 178,
+        "minutos_esperados": 178,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -60823,8 +60837,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-05T02:49:40.500043",
-        "fraccion_baja_confianza_reciente": 0.0
+        "ultimo_heartbeat": "2026-12-05T02:57:45.319009",
+        "fraccion_baja_confianza_reciente": 0.02
       }
     ],
     "procesamiento_diario": {
@@ -60844,7 +60858,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-05T02:40:16.465098"
+        "actualizado_en": "2026-12-05T02:50:16.600669"
       },
       "mantenimiento": {
         "ok": true,
@@ -60880,7 +60894,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:35 del 04/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-05T02:46:12"
+        "actualizado_en": "2026-12-05T02:56:13"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-06T05:10:07.869609",
-  "generado_en_epoch": 1796551807,
+  "generado_en": "2026-12-06T05:20:08.706510",
+  "generado_en_epoch": 1796552408,
   "dias": [
     {
       "fecha": "2026-12-06",
@@ -55,21 +55,21 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 311,
-        "minutos_esperados": 310,
+        "minutos_cubiertos": 320,
+        "minutos_esperados": 320,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
         "estado": "sin_registro",
-        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 4 bloques.",
+        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 8 bloques.",
         "reportado": 0,
-        "sistema": 4,
+        "sistema": 8,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 1,
-        "bloques_sin_reportar": 4,
+        "despachos_sin_reportar": 2,
+        "bloques_sin_reportar": 8,
         "sin_reportar_confirmados": 0,
         "por_anotar": 0,
         "horas_por_anotar": [],
@@ -61022,10 +61022,10 @@
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
-        "ok": true,
-        "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-06T05:10:01.232458",
-        "fraccion_baja_confianza_reciente": 0.37
+        "ok": false,
+        "mensaje": "56% de predicciones recientes de baja confianza.",
+        "ultimo_heartbeat": "2026-12-06T05:20:07.745272",
+        "fraccion_baja_confianza_reciente": 0.56
       }
     ],
     "procesamiento_diario": {
@@ -61045,7 +61045,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-06T05:00:17.540191"
+        "actualizado_en": "2026-12-06T05:10:15.983237"
       },
       "mantenimiento": {
         "ok": true,
@@ -61065,12 +61065,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-06T05:10:03.313714"
+        "actualizado_en": "2026-12-06T05:20:04.061632"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 182 tandas anotadas, 59 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-06T04:20:05.824101"
+        "actualizado_en": "2026-12-06T05:20:05.953089"
       },
       "atribucion": {
         "ok": true,
@@ -61081,7 +61081,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:35 del 04/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-06T05:07:51"
+        "actualizado_en": "2026-12-06T05:17:52"
       }
     }
   }

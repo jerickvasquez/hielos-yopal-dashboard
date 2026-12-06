@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-06T01:10:07.834818",
-  "generado_en_epoch": 1796537407,
+  "generado_en": "2026-12-06T01:20:08.724741",
+  "generado_en_epoch": 1796538008,
   "dias": [
     {
       "fecha": "2026-12-06",
@@ -15,8 +15,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 70,
-        "minutos_esperados": 70,
+        "minutos_cubiertos": 81,
+        "minutos_esperados": 80,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -204,7 +204,7 @@
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "4 despacho(s) (16 bloques) que nadie anotó; 4 fila(s) mal llenadas; 2 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso); 2 despacho(s) de noche/madrugada sin anotar por revisar en video.",
+        "mensaje": "5 despacho(s) (20 bloques) que nadie anotó; 4 fila(s) mal llenadas; 1 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso); 2 despacho(s) de noche/madrugada sin anotar por revisar en video.",
         "reportado": 0,
         "sistema": 32,
         "tandas": 0,
@@ -212,10 +212,9 @@
         "tandas_no_verificables": 0,
         "despachos_sin_reportar": 8,
         "bloques_sin_reportar": 32,
-        "sin_reportar_confirmados": 4,
-        "por_anotar": 2,
+        "sin_reportar_confirmados": 5,
+        "por_anotar": 1,
         "horas_por_anotar": [
-          "2026-12-05T22:41:38.992117",
           "2026-12-05T23:42:12.551840"
         ],
         "errores_llenado": 4
@@ -60987,7 +60986,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-06T01:09:59.627572",
+        "ultimo_heartbeat": "2026-12-06T01:20:06.697910",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -61008,7 +61007,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-06T01:00:18.927354"
+        "actualizado_en": "2026-12-06T01:10:16.489969"
       },
       "mantenimiento": {
         "ok": true,
@@ -61028,12 +61027,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-06T01:10:03.262876"
+        "actualizado_en": "2026-12-06T01:20:04.031766"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 182 tandas anotadas, 59 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-06T00:20:05.958270"
+        "actualizado_en": "2026-12-06T01:20:05.950831"
       },
       "atribucion": {
         "ok": true,
@@ -61044,7 +61043,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:35 del 04/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-06T01:07:34"
+        "actualizado_en": "2026-12-06T01:17:35"
       }
     }
   }

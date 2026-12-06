@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-06T02:14:29.596079",
-  "generado_en_epoch": 1796541269,
+  "generado_en": "2026-12-06T02:20:08.687095",
+  "generado_en_epoch": 1796541608,
   "dias": [
     {
       "fecha": "2026-12-06",
@@ -36,21 +36,21 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 135,
-        "minutos_esperados": 134,
+        "minutos_cubiertos": 140,
+        "minutos_esperados": 140,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
-        "estado": "ok",
-        "mensaje": "Sin producción: nada anotado ni contado.",
+        "estado": "sin_registro",
+        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 4 bloques.",
         "reportado": 0,
-        "sistema": 0,
+        "sistema": 4,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 0,
-        "bloques_sin_reportar": 0,
+        "despachos_sin_reportar": 1,
+        "bloques_sin_reportar": 4,
         "sin_reportar_confirmados": 0,
         "por_anotar": 0,
         "horas_por_anotar": [],
@@ -225,7 +225,7 @@
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "5 despacho(s) (20 bloques) que nadie anotó; 4 fila(s) mal llenadas; 1 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso); 2 despacho(s) de noche/madrugada sin anotar por revisar en video.",
+        "mensaje": "6 despacho(s) (24 bloques) que nadie anotó; 4 fila(s) mal llenadas; 2 despacho(s) de noche/madrugada sin anotar por revisar en video.",
         "reportado": 0,
         "sistema": 32,
         "tandas": 0,
@@ -233,11 +233,9 @@
         "tandas_no_verificables": 0,
         "despachos_sin_reportar": 8,
         "bloques_sin_reportar": 32,
-        "sin_reportar_confirmados": 5,
-        "por_anotar": 1,
-        "horas_por_anotar": [
-          "2026-12-05T23:42:12.551840"
-        ],
+        "sin_reportar_confirmados": 6,
+        "por_anotar": 0,
+        "horas_por_anotar": [],
         "errores_llenado": 4
       }
     },
@@ -61006,9 +61004,9 @@
       {
         "planta": "desconocida",
         "ok": false,
-        "mensaje": "98% de predicciones recientes de baja confianza.",
-        "ultimo_heartbeat": "2026-12-06T02:14:11.774839",
-        "fraccion_baja_confianza_reciente": 0.985
+        "mensaje": "99% de predicciones recientes de baja confianza.",
+        "ultimo_heartbeat": "2026-12-06T02:19:46.173182",
+        "fraccion_baja_confianza_reciente": 0.99
       }
     ],
     "procesamiento_diario": {
@@ -61020,7 +61018,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 640.3,
+        "libre_gb": 640.2,
         "total_gb": 984.1,
         "mensaje": "640 GB libres de 984 GB."
       },
@@ -61028,7 +61026,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-06T02:10:16.208343"
+        "actualizado_en": "2026-12-06T02:14:37.737027"
       },
       "mantenimiento": {
         "ok": true,
@@ -61048,12 +61046,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-06T02:10:03.084088"
+        "actualizado_en": "2026-12-06T02:20:03.947494"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 182 tandas anotadas, 59 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-06T01:20:05.950831"
+        "actualizado_en": "2026-12-06T02:20:05.726674"
       },
       "atribucion": {
         "ok": true,
@@ -61064,7 +61062,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:35 del 04/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-06T02:12:39"
+        "actualizado_en": "2026-12-06T02:17:39"
       }
     }
   }

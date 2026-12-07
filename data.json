@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-07T06:13:35.281146",
-  "generado_en_epoch": 1796642015,
+  "generado_en": "2026-12-07T06:20:08.807627",
+  "generado_en_epoch": 1796642408,
   "dias": [
     {
       "fecha": "2026-12-07",
@@ -19,7 +19,7 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": true,
           "motivo_revision": "madrugada",
           "tamano": "sin_dato",
@@ -36,21 +36,21 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 373,
-        "minutos_esperados": 373,
+        "minutos_cubiertos": 380,
+        "minutos_esperados": 380,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
-        "estado": "ok",
-        "mensaje": "Sin producción: nada anotado ni contado.",
+        "estado": "sin_registro",
+        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 4 bloques.",
         "reportado": 0,
-        "sistema": 0,
+        "sistema": 4,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 0,
-        "bloques_sin_reportar": 0,
+        "despachos_sin_reportar": 1,
+        "bloques_sin_reportar": 4,
         "sin_reportar_confirmados": 0,
         "por_anotar": 0,
         "horas_por_anotar": [],
@@ -174,7 +174,7 @@
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "1 de 1 tandas no cuadran; 1 despacho(s) (4 bloques) que nadie anotó; 2 fila(s) mal llenadas; 2 despacho(s) de noche/madrugada sin anotar por revisar en video.",
+        "mensaje": "1 de 1 tandas no cuadran; 1 despacho(s) (4 bloques) que nadie anotó; 4 fila(s) mal llenadas; 2 despacho(s) de noche/madrugada sin anotar por revisar en video.",
         "reportado": 72,
         "sistema": 16,
         "tandas": 1,
@@ -185,7 +185,7 @@
         "sin_reportar_confirmados": 1,
         "por_anotar": 0,
         "horas_por_anotar": [],
-        "errores_llenado": 2
+        "errores_llenado": 4
       }
     },
     {
@@ -61134,10 +61134,10 @@
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
-        "ok": false,
-        "mensaje": "78% de predicciones recientes de baja confianza.",
-        "ultimo_heartbeat": "2026-12-07T06:12:59.476319",
-        "fraccion_baja_confianza_reciente": 0.785
+        "ok": true,
+        "mensaje": "Operando normal.",
+        "ultimo_heartbeat": "2026-12-07T06:19:48.182913",
+        "fraccion_baja_confianza_reciente": 0.08
       }
     ],
     "procesamiento_diario": {
@@ -61149,7 +61149,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 650.3,
+        "libre_gb": 650.2,
         "total_gb": 984.1,
         "mensaje": "650 GB libres de 984 GB."
       },
@@ -61157,7 +61157,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-07T06:10:16.903376"
+        "actualizado_en": "2026-12-07T06:13:44.408151"
       },
       "mantenimiento": {
         "ok": true,
@@ -61171,18 +61171,18 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "920 clips disponibles en la pagina (0 nuevos). Espacio: 7.2 de 9 GB.",
-        "actualizado_en": "2026-12-07T05:40:07.364444"
+        "mensaje": "921 clips disponibles en la pagina (1 nuevos). Espacio: 7.2 de 9 GB.",
+        "actualizado_en": "2026-12-07T06:19:46.058345"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-07T06:10:03.477853"
+        "actualizado_en": "2026-12-07T06:20:04.121076"
       },
       "planilla": {
         "ok": true,
-        "mensaje": "Planilla leída: 183 tandas anotadas, 64 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-07T05:20:05.914608"
+        "mensaje": "Planilla leída: 183 tandas anotadas, 66 fila(s) mal llenadas.",
+        "actualizado_en": "2026-12-07T06:20:05.913810"
       },
       "atribucion": {
         "ok": true,
@@ -61193,7 +61193,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:35 del 04/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-07T06:09:20"
+        "actualizado_en": "2026-12-07T06:19:21"
       }
     }
   }

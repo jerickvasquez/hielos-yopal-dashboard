@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-07T14:21:10.698908",
-  "generado_en_epoch": 1796671270,
+  "generado_en": "2026-12-07T14:22:28.342079",
+  "generado_en_epoch": 1796671348,
   "dias": [
     {
       "fecha": "2026-12-07",
@@ -36,9 +36,9 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 823,
-        "minutos_esperados": 861,
-        "porcentaje": 95.6,
+        "minutos_cubiertos": 825,
+        "minutos_esperados": 862,
+        "porcentaje": 95.7,
         "huecos": [
           {
             "inicio": "13:43",
@@ -61133,17 +61133,17 @@
   ],
   "estado": {
     "dvr": {
-      "ok": true,
-      "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-07T12:00:05.137085"
+      "ok": false,
+      "mensaje": "ATENCION: la grabacion del DVR estaba APAGADA y se reactivo automaticamente (Enable=True, franjas activas 7/8). Alguien con acceso de admin la desactivo -- revisar el equipo.",
+      "verificado_en": "2026-12-07T14:22:23.173027"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": false,
-        "mensaje": "Heartbeat viejo (2309s); 99% de predicciones recientes de baja confianza.",
-        "ultimo_heartbeat": "2026-12-07T13:42:42.051632",
-        "fraccion_baja_confianza_reciente": 0.99
+        "mensaje": "87% de predicciones recientes de baja confianza.",
+        "ultimo_heartbeat": "2026-12-07T14:22:14.498899",
+        "fraccion_baja_confianza_reciente": 0.87
       }
     ],
     "procesamiento_diario": {
@@ -61163,7 +61163,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-07T13:40:18.294699"
+        "actualizado_en": "2026-12-07T14:21:17.859584"
       },
       "mantenimiento": {
         "ok": true,
@@ -61196,10 +61196,10 @@
         "actualizado_en": "2026-12-06T23:00:47.122445"
       },
       "camara": {
-        "ok": null,
-        "mensaje": "Sin revisión reciente de la cámara (el conteo en vivo no está corriendo).",
+        "ok": true,
+        "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-07T13:39:47"
+        "actualizado_en": "2026-12-07T14:21:14"
       }
     }
   }

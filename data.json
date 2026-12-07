@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-07T18:50:07.731253",
-  "generado_en_epoch": 1796687407,
+  "generado_en": "2026-12-07T18:50:55.249560",
+  "generado_en_epoch": 1796687455,
   "dias": [
     {
       "fecha": "2026-12-07",
@@ -10,7 +10,7 @@
         {
           "canal": "0",
           "clase": "sin_identificar",
-          "unidades": 8
+          "unidades": 12
         }
       ],
       "despachos": [
@@ -41,21 +41,35 @@
           "planta_fuente": null,
           "gap_anterior_seg": 43727.9,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-07T18:50:46.735743",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 1711.8,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
         {
           "planta": "desconocida",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 2,
+          "bloques": 8
         }
       ],
       "por_clase": [
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 2,
+          "bloques": 8
         }
       ],
       "anomalia": {
@@ -63,9 +77,9 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1092,
+        "minutos_cubiertos": 1093,
         "minutos_esperados": 1130,
-        "porcentaje": 96.6,
+        "porcentaje": 96.7,
         "huecos": [
           {
             "inicio": "13:43",
@@ -61168,9 +61182,9 @@
       {
         "planta": "desconocida",
         "ok": false,
-        "mensaje": "90% de predicciones recientes de baja confianza.",
-        "ultimo_heartbeat": "2026-12-07T18:49:58.919116",
-        "fraccion_baja_confianza_reciente": 0.9
+        "mensaje": "92% de predicciones recientes de baja confianza.",
+        "ultimo_heartbeat": "2026-12-07T18:50:29.340588",
+        "fraccion_baja_confianza_reciente": 0.915
       }
     ],
     "procesamiento_diario": {
@@ -61190,7 +61204,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-07T18:40:16.780565"
+        "actualizado_en": "2026-12-07T18:50:17.208184"
       },
       "mantenimiento": {
         "ok": true,

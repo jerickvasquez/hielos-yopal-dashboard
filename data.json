@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-07T13:40:09.326549",
-  "generado_en_epoch": 1796668809,
+  "generado_en": "2026-12-07T14:21:10.698908",
+  "generado_en_epoch": 1796671270,
   "dias": [
     {
       "fecha": "2026-12-07",
@@ -36,10 +36,16 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 820,
-        "minutos_esperados": 820,
-        "porcentaje": 100.0,
-        "huecos": []
+        "minutos_cubiertos": 823,
+        "minutos_esperados": 861,
+        "porcentaje": 95.6,
+        "huecos": [
+          {
+            "inicio": "13:43",
+            "fin": "14:21",
+            "minutos": 38
+          }
+        ]
       },
       "validacion": {
         "estado": "sin_registro",
@@ -61135,9 +61141,9 @@
       {
         "planta": "desconocida",
         "ok": false,
-        "mensaje": "100% de predicciones recientes de baja confianza.",
-        "ultimo_heartbeat": "2026-12-07T13:39:41.081364",
-        "fraccion_baja_confianza_reciente": 1.0
+        "mensaje": "Heartbeat viejo (2309s); 99% de predicciones recientes de baja confianza.",
+        "ultimo_heartbeat": "2026-12-07T13:42:42.051632",
+        "fraccion_baja_confianza_reciente": 0.99
       }
     ],
     "procesamiento_diario": {
@@ -61157,7 +61163,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-07T13:30:16.691434"
+        "actualizado_en": "2026-12-07T13:40:18.294699"
       },
       "mantenimiento": {
         "ok": true,
@@ -61167,7 +61173,7 @@
       "informes": {
         "ok": true,
         "mensaje": "Informe(s) 2026-12-06, 2026-12-07 publicados; 90 informes disponibles para descargar.",
-        "actualizado_en": "2026-12-07T13:20:26.131493"
+        "actualizado_en": "2026-12-07T14:21:03.949504"
       },
       "clips": {
         "ok": true,
@@ -61177,12 +61183,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-07T13:40:04.662104"
+        "actualizado_en": "2026-12-07T14:20:23.845189"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 183 tandas anotadas, 66 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-07T13:20:06.365085"
+        "actualizado_en": "2026-12-07T14:20:45.368543"
       },
       "atribucion": {
         "ok": true,
@@ -61190,8 +61196,8 @@
         "actualizado_en": "2026-12-06T23:00:47.122445"
       },
       "camara": {
-        "ok": false,
-        "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:35 del 04/12. Revisarla en el sitio.",
+        "ok": null,
+        "mensaje": "Sin revisión reciente de la cámara (el conteo en vivo no está corriendo).",
         "etiqueta": null,
         "actualizado_en": "2026-12-07T13:39:47"
       }

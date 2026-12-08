@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-08T04:10:07.422017",
-  "generado_en_epoch": 1796721007,
+  "generado_en": "2026-12-08T04:20:08.363969",
+  "generado_en_epoch": 1796721608,
   "dias": [
     {
       "fecha": "2026-12-08",
@@ -36,21 +36,21 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 250,
-        "minutos_esperados": 250,
+        "minutos_cubiertos": 261,
+        "minutos_esperados": 260,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
-        "estado": "ok",
-        "mensaje": "Sin producción: nada anotado ni contado.",
+        "estado": "sin_registro",
+        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 4 bloques.",
         "reportado": 0,
-        "sistema": 0,
+        "sistema": 4,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 0,
-        "bloques_sin_reportar": 0,
+        "despachos_sin_reportar": 1,
+        "bloques_sin_reportar": 4,
         "sin_reportar_confirmados": 0,
         "por_anotar": 0,
         "horas_por_anotar": [],
@@ -61265,9 +61265,9 @@
       {
         "planta": "desconocida",
         "ok": false,
-        "mensaje": "66% de predicciones recientes de baja confianza.",
-        "ultimo_heartbeat": "2026-12-08T04:09:59.580761",
-        "fraccion_baja_confianza_reciente": 0.655
+        "mensaje": "72% de predicciones recientes de baja confianza.",
+        "ultimo_heartbeat": "2026-12-08T04:20:06.754527",
+        "fraccion_baja_confianza_reciente": 0.72
       }
     ],
     "procesamiento_diario": {
@@ -61279,15 +61279,15 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 654.5,
+        "libre_gb": 654.4,
         "total_gb": 984.1,
-        "mensaje": "655 GB libres de 984 GB."
+        "mensaje": "654 GB libres de 984 GB."
       },
       "publicacion": {
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-08T04:01:23.721262"
+        "actualizado_en": "2026-12-08T04:10:16.398042"
       },
       "mantenimiento": {
         "ok": true,
@@ -61307,12 +61307,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-08T04:10:02.755736"
+        "actualizado_en": "2026-12-08T04:20:03.591645"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 183 tandas anotadas, 66 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-08T03:20:05.362819"
+        "actualizado_en": "2026-12-08T04:20:06.112998"
       },
       "atribucion": {
         "ok": true,
@@ -61323,7 +61323,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:31 del 07/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-08T04:07:04"
+        "actualizado_en": "2026-12-08T04:17:04"
       }
     }
   }

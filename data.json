@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-08T18:40:08.983555",
-  "generado_en_epoch": 1796773208,
+  "generado_en": "2026-12-08T18:50:07.682829",
+  "generado_en_epoch": 1796773807,
   "dias": [
     {
       "fecha": "2026-12-08",
@@ -57,7 +57,7 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
           "tamano": "sin_dato",
@@ -98,8 +98,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1120,
-        "minutos_esperados": 1120,
+        "minutos_cubiertos": 1131,
+        "minutos_esperados": 1130,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -61326,10 +61326,10 @@
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
-        "ok": false,
-        "mensaje": "88% de predicciones recientes de baja confianza.",
-        "ultimo_heartbeat": "2026-12-08T18:39:54.922250",
-        "fraccion_baja_confianza_reciente": 0.875
+        "ok": true,
+        "mensaje": "Operando normal.",
+        "ultimo_heartbeat": "2026-12-08T18:50:03.665539",
+        "fraccion_baja_confianza_reciente": 0.215
       }
     ],
     "procesamiento_diario": {
@@ -61341,7 +61341,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 653.9,
+        "libre_gb": 653.8,
         "total_gb": 984.1,
         "mensaje": "654 GB libres de 984 GB."
       },
@@ -61349,7 +61349,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-08T18:30:17.616183"
+        "actualizado_en": "2026-12-08T18:40:17.470013"
       },
       "mantenimiento": {
         "ok": true,
@@ -61363,13 +61363,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "913 clips disponibles en la pagina (0 nuevos). Espacio: 7.1 de 9 GB.",
-        "actualizado_en": "2026-12-08T18:40:07.475117"
+        "mensaje": "914 clips disponibles en la pagina (1 nuevos). Espacio: 7.2 de 9 GB.",
+        "actualizado_en": "2026-12-08T18:46:25.595764"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-08T18:40:04.204289"
+        "actualizado_en": "2026-12-08T18:50:02.864132"
       },
       "planilla": {
         "ok": true,
@@ -61385,7 +61385,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:31 del 07/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-08T18:37:57"
+        "actualizado_en": "2026-12-08T18:47:58"
       }
     }
   }

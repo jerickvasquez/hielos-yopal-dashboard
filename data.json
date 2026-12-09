@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-08T21:10:08.001015",
-  "generado_en_epoch": 1796782208,
+  "generado_en": "2026-12-08T21:20:09.099742",
+  "generado_en_epoch": 1796782809,
   "dias": [
     {
       "fecha": "2026-12-08",
@@ -112,14 +112,14 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1270,
-        "minutos_esperados": 1270,
+        "minutos_cubiertos": 1281,
+        "minutos_esperados": 1280,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "1 despacho(s) (4 bloques) que nadie anotó; 3 fila(s) mal llenadas; 2 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso); 1 despacho(s) de noche/madrugada sin anotar por revisar en video.",
+        "mensaje": "3 despacho(s) (12 bloques) que nadie anotó; 3 fila(s) mal llenadas; 1 despacho(s) de noche/madrugada sin anotar por revisar en video.",
         "reportado": 0,
         "sistema": 16,
         "tandas": 0,
@@ -127,12 +127,9 @@
         "tandas_no_verificables": 0,
         "despachos_sin_reportar": 4,
         "bloques_sin_reportar": 16,
-        "sin_reportar_confirmados": 1,
-        "por_anotar": 2,
-        "horas_por_anotar": [
-          "2026-12-08T18:27:31.230532",
-          "2026-12-08T18:51:43.877018"
-        ],
+        "sin_reportar_confirmados": 3,
+        "por_anotar": 0,
+        "horas_por_anotar": [],
         "errores_llenado": 3
       }
     },
@@ -61345,8 +61342,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-08T21:09:57.125066",
-        "fraccion_baja_confianza_reciente": 0.095
+        "ultimo_heartbeat": "2026-12-08T21:20:04.057101",
+        "fraccion_baja_confianza_reciente": 0.165
       }
     ],
     "procesamiento_diario": {
@@ -61366,7 +61363,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-08T21:00:17.870086"
+        "actualizado_en": "2026-12-08T21:10:17.146231"
       },
       "mantenimiento": {
         "ok": true,
@@ -61386,12 +61383,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-08T21:10:03.339558"
+        "actualizado_en": "2026-12-08T21:20:04.321401"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 183 tandas anotadas, 69 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-08T20:20:10.416484"
+        "actualizado_en": "2026-12-08T21:20:06.612556"
       },
       "atribucion": {
         "ok": true,
@@ -61402,7 +61399,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:31 del 07/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-08T21:08:06"
+        "actualizado_en": "2026-12-08T21:18:07"
       }
     }
   }

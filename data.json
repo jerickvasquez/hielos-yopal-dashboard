@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-10T13:40:11.037608",
-  "generado_en_epoch": 1796928011,
+  "generado_en": "2026-12-10T13:40:24.012431",
+  "generado_en_epoch": 1796928024,
   "dias": [
     {
       "fecha": "2026-12-10",
@@ -11,6 +11,11 @@
           "canal": "1",
           "clase": "bloque_pequeno",
           "unidades": 52
+        },
+        {
+          "canal": "1",
+          "clase": "sin_identificar",
+          "unidades": 4
         }
       ],
       "despachos": [
@@ -195,6 +200,20 @@
           "planta_fuente": "color",
           "gap_anterior_seg": 8817.4,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-10T13:40:06.605726",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
@@ -207,6 +226,11 @@
           "planta": "2",
           "despachos": 11,
           "bloques": 44
+        },
+        {
+          "planta": "desconocida",
+          "despachos": 1,
+          "bloques": 4
         }
       ],
       "por_clase": [
@@ -215,6 +239,12 @@
           "etiqueta": "Pequeño",
           "despachos": 13,
           "bloques": 52
+        },
+        {
+          "clase": "sin_identificar",
+          "etiqueta": "Sin identificar",
+          "despachos": 1,
+          "bloques": 4
         }
       ],
       "anomalia": {
@@ -62054,7 +62084,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 668.3,
+        "libre_gb": 668.2,
         "total_gb": 984.1,
         "mensaje": "668 GB libres de 984 GB."
       },
@@ -62062,7 +62092,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-10T13:30:27.389106"
+        "actualizado_en": "2026-12-10T13:40:20.532879"
       },
       "mantenimiento": {
         "ok": true,

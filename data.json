@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-10T10:40:13.165961",
-  "generado_en_epoch": 1796917213,
+  "generado_en": "2026-12-10T10:40:36.725194",
+  "generado_en_epoch": 1796917236,
   "dias": [
     {
       "fecha": "2026-12-10",
@@ -10,6 +10,11 @@
         {
           "canal": "0",
           "clase": "bloque_grande",
+          "unidades": 4
+        },
+        {
+          "canal": "1",
+          "clase": "sin_identificar",
           "unidades": 4
         }
       ],
@@ -27,11 +32,30 @@
           "planta_fuente": "tamano",
           "gap_anterior_seg": null,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-10T10:40:21.745953",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
         {
           "planta": "4",
+          "despachos": 1,
+          "bloques": 4
+        },
+        {
+          "planta": "desconocida",
           "despachos": 1,
           "bloques": 4
         }
@@ -40,6 +64,12 @@
         {
           "clase": "bloque_grande",
           "etiqueta": "Grande",
+          "despachos": 1,
+          "bloques": 4
+        },
+        {
+          "clase": "sin_identificar",
+          "etiqueta": "Sin identificar",
           "despachos": 1,
           "bloques": 4
         }
@@ -61780,7 +61810,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-10T10:33:52.771207"
+        "actualizado_en": "2026-12-10T10:40:22.106392"
       },
       "mantenimiento": {
         "ok": true,
@@ -61816,7 +61846,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-10T10:35:21"
+        "actualizado_en": "2026-12-10T10:40:21"
       }
     }
   }

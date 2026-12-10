@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-09T19:30:07.714709",
-  "generado_en_epoch": 1796862607,
+  "generado_en": "2026-12-09T19:37:07.671528",
+  "generado_en_epoch": 1796863027,
   "dias": [
     {
       "fecha": "2026-12-09",
@@ -10,7 +10,7 @@
         {
           "canal": "0",
           "clase": "sin_identificar",
-          "unidades": 8
+          "unidades": 12
         }
       ],
       "despachos": [
@@ -41,21 +41,35 @@
           "planta_fuente": null,
           "gap_anterior_seg": 49457.1,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-09T19:36:59.585313",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 5539.5,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
         {
           "planta": "desconocida",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 2,
+          "bloques": 8
         }
       ],
       "por_clase": [
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 2,
+          "bloques": 8
         }
       ],
       "anomalia": {
@@ -63,8 +77,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1170,
-        "minutos_esperados": 1170,
+        "minutos_cubiertos": 1177,
+        "minutos_esperados": 1177,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -61424,10 +61438,10 @@
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
-        "ok": false,
-        "mensaje": "66% de predicciones recientes de baja confianza.",
-        "ultimo_heartbeat": "2026-12-09T19:29:52.475745",
-        "fraccion_baja_confianza_reciente": 0.66
+        "ok": true,
+        "mensaje": "Operando normal.",
+        "ultimo_heartbeat": "2026-12-09T19:36:56.684854",
+        "fraccion_baja_confianza_reciente": 0.375
       }
     ],
     "procesamiento_diario": {
@@ -61447,7 +61461,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-09T19:20:38.830254"
+        "actualizado_en": "2026-12-09T19:30:16.799244"
       },
       "mantenimiento": {
         "ok": true,
@@ -61483,7 +61497,7 @@
         "ok": false,
         "mensaje": "No se reconoce la escena: la cámara apunta a otro lado o algo grande la tapa. Desde las 14:31 del 07/12. Revisarla en el sitio.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-09T19:29:28"
+        "actualizado_en": "2026-12-09T19:34:28"
       }
     }
   }

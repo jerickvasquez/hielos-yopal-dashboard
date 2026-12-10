@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-10T14:20:40.875054",
-  "generado_en_epoch": 1796930440,
+  "generado_en": "2026-12-10T14:30:11.035567",
+  "generado_en_epoch": 1796931011,
   "dias": [
     {
       "fecha": "2026-12-10",
@@ -10,17 +10,12 @@
         {
           "canal": "1",
           "clase": "bloque_grande",
-          "unidades": 12
+          "unidades": 16
         },
         {
           "canal": "1",
           "clase": "bloque_pequeno",
           "unidades": 56
-        },
-        {
-          "canal": "1",
-          "clase": "sin_identificar",
-          "unidades": 4
         }
       ],
       "despachos": [
@@ -264,16 +259,16 @@
         },
         {
           "hora": "2026-12-10T14:19:34.231317",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "clase": "bloque_grande",
+          "planta": "4",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
-          "gap_anterior_seg": null,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 457.1,
           "gap_sospechoso": false
         }
       ],
@@ -290,33 +285,27 @@
         },
         {
           "planta": "4",
-          "despachos": 3,
-          "bloques": 12
+          "despachos": 4,
+          "bloques": 16
         },
         {
           "planta": "desconocida",
-          "despachos": 2,
-          "bloques": 8
+          "despachos": 1,
+          "bloques": 4
         }
       ],
       "por_clase": [
         {
           "clase": "bloque_grande",
           "etiqueta": "Grande",
-          "despachos": 3,
-          "bloques": 12
+          "despachos": 4,
+          "bloques": 16
         },
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
           "despachos": 14,
           "bloques": 56
-        },
-        {
-          "clase": "sin_identificar",
-          "etiqueta": "Sin identificar",
-          "despachos": 1,
-          "bloques": 4
         }
       ],
       "anomalia": {
@@ -324,8 +313,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 501,
-        "minutos_esperados": 500,
+        "minutos_cubiertos": 511,
+        "minutos_esperados": 510,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -62150,8 +62139,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-10T14:20:30.512725",
-        "fraccion_baja_confianza_reciente": 0.04
+        "ultimo_heartbeat": "2026-12-10T14:30:07.606222",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -62171,7 +62160,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-10T14:20:27.187575"
+        "actualizado_en": "2026-12-10T14:20:50.390136"
       },
       "mantenimiento": {
         "ok": true,
@@ -62185,13 +62174,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "867 clips disponibles en la pagina (1 nuevos), 4 en cola para las proximas corridas. Espacio: 6.8 de 9 GB.",
-        "actualizado_en": "2026-12-10T14:15:41.876390"
+        "mensaje": "868 clips disponibles en la pagina (1 nuevos), 4 en cola para las proximas corridas. Espacio: 6.8 de 9 GB.",
+        "actualizado_en": "2026-12-10T14:22:12.029311"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-10T14:20:10.903136"
+        "actualizado_en": "2026-12-10T14:30:03.978072"
       },
       "planilla": {
         "ok": true,
@@ -62207,7 +62196,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-10T14:15:56"
+        "actualizado_en": "2026-12-10T14:25:57"
       }
     }
   }

@@ -360,7 +360,7 @@
     <div class="rampa" id="rampa">
       <div class="rampa-cols" id="rampa-cols" role="group" aria-label="Moldes por hora del día"></div>
       <div class="rampa-base" id="rampa-base"></div>
-      <div class="rampa-horas" aria-hidden="true"><span style="left:0">0 h</span><span style="left:25%">6 h</span><span style="left:50%">12 h</span><span style="left:75%">18 h</span><span style="left:100%;transform:translateX(-100%)">24 h</span></div>
+      <div class="rampa-horas" aria-hidden="true"><span style="left:0">6 h</span><span style="left:25%">12 h</span><span style="left:50%">18 h</span><span style="left:75%">0 h</span><span style="left:100%;transform:translateX(-100%)">6 h</span></div>
     </div>
     <div class="leyenda" id="leyenda-plantas"></div>
   </section>
@@ -435,7 +435,7 @@
     <div class="roadmap">
       <div class="road-item"><span class="badge done"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Listo</span><div><p class="road-title">Conteo automático de despachos</p><p class="road-desc">Cada salida de molde por la rampa se cuenta con hora exacta y video de respaldo, con la cámara real de producción.</p></div></div>
       <div class="road-item"><span class="badge done"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Listo</span><div><p class="road-title">Operación 24/7 vigilada</p><p class="road-desc">Conteo en vivo con reinicio automático, mantenimiento diario del disco, informe Excel diario y un vigilante externo que avisa por correo si esta página deja de actualizarse.</p></div></div>
-      <div class="road-item"><span class="badge done"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Listo</span><div><p class="road-title">Contar por la presencia del molde</p><p class="road-desc">En uso desde el 27 de septiembre. Cada vez que un molde llega a la rampa es un despacho. Verificado con la grabación del 26 de septiembre: 44 de 44 moldes, sin dobles ni falsos, de día y de noche (el conteo anterior contó 31), y la misma cifra que la planilla de los trabajadores. La madrugada, antes de las 7:00 a. m., sigue por revisar hasta verla con despachos reales.</p></div></div>
+      <div class="road-item"><span class="badge done"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Listo</span><div><p class="road-title">Contar por la presencia del molde</p><p class="road-desc">En uso desde el 27 de septiembre. Cada vez que un molde llega a la rampa es un despacho. Verificado con la grabación del 26 de septiembre: 44 de 44 moldes, sin dobles ni falsos, de día y de noche (el conteo anterior contó 31), y la misma cifra que la planilla de los trabajadores. Desde el 10 de diciembre el día va de 6 a. m. a 6 a. m. del día siguiente: lo que sale de noche y de madrugada se suma al día en que empezó el turno.</p></div></div>
       <div class="road-item"><span class="badge progress"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>En validación</span><div><p class="road-title">Planta de origen y tamaño</p><p class="road-desc">Por el color de la barra del molde (magenta, planta 1; rojo, planta 2; morado, planta 3; amarillo, planta 4), calibrado con los moldes verificados, y por la forma del molde (el grande es de la planta 4). Si el color y la forma no coinciden, no se adivina la planta. De noche el morado de la planta 3 casi no se ve: repintarlo con un color más fuerte ayudaría.</p></div></div>
     </div>
   </details>
@@ -728,7 +728,10 @@ function fechaLarga(f) {
 function etiquetaFecha(f) {
   return new Date(f + 'T12:00:00').toLocaleDateString('es-CO', { weekday: 'short', day: 'numeric', month: 'short' });
 }
-function hoyISO() { return new Date().toLocaleDateString('sv-SE'); }
+// La jornada va de 6:00 a 6:00 del dia siguiente: de madrugada "hoy" es
+// todavia la jornada de ayer (analytics/despachos.py, HORA_INICIO_JORNADA).
+const INICIO_JORNADA = 6;
+function hoyISO() { return new Date(Date.now() - INICIO_JORNADA * 3600e3).toLocaleDateString('sv-SE'); }
 
 // Color de la barra del molde de cada planta (la pintura real).
 const COLOR_PLANTA = { '1': 'var(--p1)', '2': 'var(--p2)', '3': 'var(--p3)', '4': 'var(--p4)' };
@@ -772,7 +775,7 @@ function renderDia(dia) {
   }
   const cob = dia.cobertura;
   if (cob && cob.porcentaje != null) {
-    partes.push(`La cámara estuvo contando el ${Math.round(cob.porcentaje)}${NBSP}% del día${esHoy ? ' hasta ahora' : ''}.`);
+    partes.push(`La cámara estuvo contando el ${Math.round(cob.porcentaje)}${NBSP}% del día${esHoy ? ' hasta ahora' : ''} (de 6${NBSP}a.${NBSP}m. a 6${NBSP}a.${NBSP}m.).`);
   }
   ponerTexto(document.getElementById('dia-detalle'), partes.join(' '));
 
@@ -841,15 +844,17 @@ function renderRampa(dia) {
   const base = document.getElementById('rampa-base');
   const despachos = dia.conteo_real ? (dia.despachos || []) : [];
   const porHora = Array.from({ length: 24 }, () => []);
-  // Pasada la medianoche siguiendo la tanda de la noche: al final del dia
-  // (ultima columna), marcado aparte, no en las 0 h de este dia.
-  despachos.forEach((d, i) => porHora[d.continuacion ? 23 : new Date(d.hora).getHours()].push({ d, i }));
+  // Columnas en el orden de la jornada: 6 h ... 23 h y luego 0 h ... 5 h del
+  // dia siguiente (esos moldes cuentan en este dia).
+  const columna = h => (h - INICIO_JORNADA + 24) % 24;
+  despachos.forEach((d, i) => porHora[columna(new Date(d.hora).getHours())].push({ d, i }));
   cols.style.setProperty('--n', Math.max(1, ...porHora.map(x => x.length)));  // alto de cada cuadro: CSS
   let orden = 0;
-  cols.innerHTML = porHora.map((lista, hora) => {
-    // Rayado = horas en que lo contado queda por revisar: con el conteo por
-    // presencia del molde, solo la madrugada; con el metodo anterior, tambien la noche.
-    const noche = hora < 7 || (dia.metodo !== 'presencia' && hora >= 19);
+  cols.innerHTML = porHora.map((lista, col) => {
+    // Rayado = horas en que lo contado queda por revisar: solo con el metodo
+    // anterior (noche y madrugada). El conteo actual suma a toda hora.
+    const hora = (col + INICIO_JORNADA) % 24;
+    const noche = dia.metodo !== 'presencia' && (hora < 7 || hora >= 19);
     const moldes = lista.map(({ d, i }) => {
       const planta = (!d.planta || d.planta === 'desconocida') ? 'planta sin identificar' : 'planta ' + d.planta;
       const etiqueta = `${horaMin(d.hora)}${d.continuacion ? ' (pasada la medianoche)' : ''}, ${planta}, ${d.bloques} bloques${d.por_revisar ? ', por revisar' : ''}`;
@@ -867,9 +872,9 @@ function renderRampa(dia) {
     rampa.appendChild(aviso);
   }
   const huecos = (dia.cobertura && dia.cobertura.huecos) || [];
-  const aMin = t => { const [a, b] = t.split(':').map(Number); return a * 60 + b; };
+  const aMin = t => { const [a, b] = t.split(':').map(Number); return ((a - INICIO_JORNADA + 24) % 24) * 60 + b; };
   base.innerHTML = huecos.map(x => {
-    const ini = aMin(x.inicio), fin = Math.max(aMin(x.fin), ini + 1);
+    const ini = aMin(x.inicio), fin = Math.max(aMin(x.fin) || 1440, ini + 1);
     return `<span class="hueco" style="left:${ini / 14.4}%;width:${(fin - ini) / 14.4}%" title="Sin vigilancia de ${x.inicio} a ${x.fin}"></span>`;
   }).join('');
   // Los cuadros caen una sola vez por dia elegido, no en cada refresco.
@@ -905,7 +910,7 @@ function renderLeyenda(dia) {
   }
   const siguientes = despachos.filter(d => d.continuacion);
   if (siguientes.length) {
-    items.push(`<span class="item"><span class="muestra siguiente"></span><span><strong>Pasada la medianoche</strong> ${plural(siguientes.length, 'molde', 'moldes')} que siguió la tanda de la noche</span></span>`);
+    items.push(`<span class="item"><span class="muestra siguiente"></span><span><strong>Pasada la medianoche</strong> ${plural(siguientes.length, 'molde', 'moldes')}: ${siguientes.length === 1 ? 'cuenta' : 'cuentan'} en este día (va de 6 a. m. a 6 a. m.)</span></span>`);
   }
   // Tamaño de los bloques confirmados (por el color de la barra y/o la forma del molde).
   const porClase = {};
@@ -937,7 +942,7 @@ function renderDespachosLista(despachos, conteoReal) {
           : d.planta_fuente === 'vecinos' ? ' (probable, por los despachos vecinos)' : ' (deducida por el tamaño)');
     const clase = { bloque_grande: 'bloque grande', bloque_pequeno: 'bloque pequeño' }[d.clase];
     const notas = [];
-    if (d.continuacion) notas.push('<span class="nota-neutra">Pasada la medianoche: sigue la tanda de la noche, cuenta en este día</span>');
+    if (d.continuacion) notas.push('<span class="nota-neutra">Pasada la medianoche: cuenta en este día (el día va de 6 a. m. a 6 a. m.)</span>');
     if (d.por_revisar) notas.push(`<span class="nota-aviso">${d.motivo_revision === 'noche' ? 'De noche' : 'De madrugada'}: por revisar en video</span>`);
     // Como se decidio el tamano: color de la barra y/o forma del molde
     // (analytics/despachos.py, combinar_color_y_forma).

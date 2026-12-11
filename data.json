@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-11T14:10:15.488546",
-  "generado_en_epoch": 1797016215,
+  "generado_en": "2026-12-11T14:17:20.079153",
+  "generado_en_epoch": 1797016640,
   "dias": [
     {
       "fecha": "2026-12-11",
@@ -285,8 +285,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 490,
-        "minutos_esperados": 490,
+        "minutos_cubiertos": 497,
+        "minutos_esperados": 497,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -1028,7 +1028,7 @@
       ],
       "anomalia": {
         "es_anomalia": false,
-        "motivo": "Dentro del rango habitual (130.8 +/- 58.1)."
+        "motivo": "Dentro del rango habitual (135.2 +/- 54.0)."
       },
       "cobertura": {
         "minutos_cubiertos": 1440,
@@ -1674,7 +1674,7 @@
       ],
       "anomalia": {
         "es_anomalia": false,
-        "motivo": "Dentro del rango habitual (130.5 +/- 58.0)."
+        "motivo": "Dentro del rango habitual (134.9 +/- 53.9)."
       },
       "cobertura": {
         "minutos_cubiertos": 1440,
@@ -2308,7 +2308,7 @@
       ],
       "anomalia": {
         "es_anomalia": false,
-        "motivo": "Dentro del rango habitual (128.3 +/- 58.4)."
+        "motivo": "Dentro del rango habitual (132.7 +/- 54.5)."
       },
       "cobertura": {
         "minutos_cubiertos": 1380,
@@ -2971,7 +2971,7 @@
       ],
       "anomalia": {
         "es_anomalia": false,
-        "motivo": "Dentro del rango habitual (127.5 +/- 58.1)."
+        "motivo": "Dentro del rango habitual (131.9 +/- 54.3)."
       },
       "cobertura": {
         "minutos_cubiertos": 1440,
@@ -3001,48 +3001,449 @@
       "metodo": "presencia",
       "consolidado": [
         {
-          "canal": "0",
+          "canal": "1",
           "clase": "bloque_grande",
-          "unidades": 4
-        },
-        {
-          "canal": "0",
-          "clase": "sin_identificar",
-          "unidades": 4
+          "unidades": 72
         },
         {
           "canal": "1",
           "clase": "bloque_pequeno",
-          "unidades": 20
+          "unidades": 72
         }
       ],
       "despachos": [
         {
-          "hora": "2026-12-06T13:10:38.880871",
+          "hora": "2026-12-06T08:48:38.857143",
+          "clase": "bloque_pequeno",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "solo_forma",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T08:53:45.714286",
+          "clase": "bloque_pequeno",
+          "planta": "3",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T09:16:11.428571",
+          "clase": "bloque_pequeno",
+          "planta": "2",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T11:08:37.714286",
           "clase": "bloque_grande",
           "planta": "4",
           "bloques": 4,
           "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "solo_forma",
-          "planta_deducida": true,
-          "planta_fuente": "tamano",
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
           "gap_anterior_seg": null,
           "gap_sospechoso": false
         },
         {
-          "hora": "2026-12-06T22:36:18.747762",
-          "clase": "sin_identificar",
+          "hora": "2026-12-06T11:18:39.428571",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 601.7,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T11:25:53.714286",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 434.3,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T11:59:14.285714",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 2000.6,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T12:20:05.142857",
+          "clase": "bloque_pequeno",
+          "planta": "3",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 12379.4,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T12:27:16.571429",
+          "clase": "bloque_pequeno",
+          "planta": "3",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 431.4,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T12:32:09.714286",
+          "clase": "bloque_pequeno",
+          "planta": "1",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T12:52:48.571429",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 3214.3,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T13:25:43.428571",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 1974.9,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T14:13:34.857143",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 2871.4,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T14:45:30.285714",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 1915.4,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T14:59:40.571429",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 850.3,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T15:10:44.571429",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 664.0,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T15:30:42.857143",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 1198.3,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T15:47:50.857143",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 1028.0,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T16:14:12",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 1581.1,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T16:23:32",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 560.0,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T16:49:47.428571",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 1575.4,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T17:02:56.571429",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 789.1,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T17:13:43.428571",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 646.9,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T17:23:00.571429",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 557.1,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T19:10:17.714286",
+          "clase": "bloque_pequeno",
           "planta": "desconocida",
           "bloques": 4,
           "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "discrepancia",
           "planta_deducida": false,
           "planta_fuente": null,
-          "gap_anterior_seg": null,
+          "gap_anterior_seg": 37298.9,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T19:14:46.857143",
+          "clase": "bloque_pequeno",
+          "planta": "3",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 24450.3,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T19:35:50.857143",
+          "clase": "bloque_pequeno",
+          "planta": "1",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 25421.1,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T22:49:44",
+          "clase": "bloque_pequeno",
+          "planta": "3",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 12897.1,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T22:56:19.428571",
+          "clase": "bloque_pequeno",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "discrepancia",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 13561.7,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T23:01:21.714286",
+          "clase": "bloque_pequeno",
+          "planta": "1",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 12330.9,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T23:11:29.714286",
+          "clase": "bloque_pequeno",
+          "planta": "1",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 608.0,
           "gap_sospechoso": false
         },
         {
@@ -3057,7 +3458,7 @@
           "planta_deducida": false,
           "planta_fuente": null,
           "continuacion": true,
-          "gap_anterior_seg": null,
+          "gap_anterior_seg": 5741.1,
           "gap_sospechoso": false
         },
         {
@@ -3087,7 +3488,7 @@
           "planta_deducida": false,
           "planta_fuente": "color",
           "continuacion": true,
-          "gap_anterior_seg": null,
+          "gap_anterior_seg": 18954.3,
           "gap_sospechoso": false
         },
         {
@@ -3102,7 +3503,7 @@
           "planta_deducida": false,
           "planta_fuente": "color",
           "continuacion": true,
-          "gap_anterior_seg": null,
+          "gap_anterior_seg": 17936.6,
           "gap_sospechoso": false
         },
         {
@@ -3124,48 +3525,47 @@
       "por_planta": [
         {
           "planta": "1",
+          "despachos": 5,
+          "bloques": 20
+        },
+        {
+          "planta": "2",
           "despachos": 1,
           "bloques": 4
         },
         {
           "planta": "3",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 6,
+          "bloques": 24
         },
         {
           "planta": "4",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 18,
+          "bloques": 72
         },
         {
           "planta": "desconocida",
-          "despachos": 4,
-          "bloques": 16
+          "despachos": 6,
+          "bloques": 24
         }
       ],
       "por_clase": [
         {
           "clase": "bloque_grande",
           "etiqueta": "Grande",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 18,
+          "bloques": 72
         },
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
-          "despachos": 5,
-          "bloques": 20
-        },
-        {
-          "clase": "sin_identificar",
-          "etiqueta": "Sin identificar",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 18,
+          "bloques": 72
         }
       ],
       "anomalia": {
         "es_anomalia": false,
-        "motivo": "Dentro del rango habitual (130.0 +/- 55.3)."
+        "motivo": "Dentro del rango habitual (130.5 +/- 54.5)."
       },
       "cobertura": {
         "minutos_cubiertos": 1440,
@@ -3201,12 +3601,12 @@
         },
         {
           "canal": "0",
-          "clase": "bloque_pequeno",
-          "unidades": 4
+          "clase": "sin_identificar",
+          "unidades": 20
         },
         {
-          "canal": "0",
-          "clase": "sin_identificar",
+          "canal": "1",
+          "clase": "bloque_pequeno",
           "unidades": 24
         }
       ],
@@ -3296,37 +3696,107 @@
           "gap_sospechoso": false
         },
         {
-          "hora": "2026-12-06T02:14:21.743722",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "hora": "2026-12-06T02:31:06.857143",
+          "clase": "bloque_pequeno",
+          "planta": "3",
           "bloques": 4,
           "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
+          "planta_fuente": "color",
           "continuacion": true,
-          "gap_anterior_seg": 9129.2,
+          "gap_anterior_seg": null,
           "gap_sospechoso": false
         },
         {
-          "hora": "2026-12-06T04:59:36.712843",
+          "hora": "2026-12-06T02:35:38.285714",
           "clase": "bloque_pequeno",
           "planta": "desconocida",
           "bloques": 4,
           "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "discrepancia",
+          "tamano": "solo_forma",
           "planta_deducida": false,
           "planta_fuente": null,
           "continuacion": true,
           "gap_anterior_seg": null,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T02:47:57.714286",
+          "clase": "bloque_pequeno",
+          "planta": "1",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "continuacion": true,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T04:04:33.714286",
+          "clase": "bloque_pequeno",
+          "planta": "1",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "continuacion": true,
+          "gap_anterior_seg": 4596.0,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T04:10:00.571429",
+          "clase": "bloque_pequeno",
+          "planta": "3",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "continuacion": true,
+          "gap_anterior_seg": 5933.7,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-06T04:14:33.714286",
+          "clase": "bloque_pequeno",
+          "planta": "3",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "continuacion": true,
+          "gap_anterior_seg": 273.1,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
+        {
+          "planta": "1",
+          "despachos": 2,
+          "bloques": 8
+        },
+        {
+          "planta": "3",
+          "despachos": 3,
+          "bloques": 12
+        },
         {
           "planta": "4",
           "despachos": 1,
@@ -3334,8 +3804,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 7,
-          "bloques": 28
+          "despachos": 6,
+          "bloques": 24
         }
       ],
       "por_clase": [
@@ -3348,14 +3818,14 @@
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 6,
+          "bloques": 24
         },
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 6,
-          "bloques": 24
+          "despachos": 5,
+          "bloques": 20
         }
       ],
       "anomalia": {
@@ -64408,7 +64878,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-11T14:09:52.717090",
+        "ultimo_heartbeat": "2026-12-11T14:16:58.108355",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -64421,15 +64891,15 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 627.6,
+        "libre_gb": 626.9,
         "total_gb": 984.1,
-        "mensaje": "628 GB libres de 984 GB."
+        "mensaje": "627 GB libres de 984 GB."
       },
       "publicacion": {
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-11T14:00:33.462278"
+        "actualizado_en": "2026-12-11T14:10:24.053759"
       },
       "mantenimiento": {
         "ok": true,
@@ -64465,7 +64935,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-11T14:08:03"
+        "actualizado_en": "2026-12-11T14:13:04"
       }
     }
   }

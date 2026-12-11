@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-11T11:20:34.501684",
-  "generado_en_epoch": 1797006034,
+  "generado_en": "2026-12-11T11:20:46.875860",
+  "generado_en_epoch": 1797006046,
   "dias": [
     {
       "fecha": "2026-12-11",
@@ -11,6 +11,11 @@
           "canal": "1",
           "clase": "bloque_pequeno",
           "unidades": 32
+        },
+        {
+          "canal": "1",
+          "clase": "sin_identificar",
+          "unidades": 4
         }
       ],
       "despachos": [
@@ -125,6 +130,20 @@
           "planta_fuente": null,
           "gap_anterior_seg": 9380.7,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-11T11:20:31.093831",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
@@ -145,8 +164,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 3,
-          "bloques": 12
+          "despachos": 4,
+          "bloques": 16
         }
       ],
       "por_clase": [
@@ -155,6 +174,12 @@
           "etiqueta": "Pequeño",
           "despachos": 8,
           "bloques": 32
+        },
+        {
+          "clase": "sin_identificar",
+          "etiqueta": "Sin identificar",
+          "despachos": 1,
+          "bloques": 4
         }
       ],
       "anomalia": {
@@ -64290,7 +64315,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 642.1,
+        "libre_gb": 642.0,
         "total_gb": 984.1,
         "mensaje": "642 GB libres de 984 GB."
       },
@@ -64298,7 +64323,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-11T11:20:20.462325"
+        "actualizado_en": "2026-12-11T11:20:43.305218"
       },
       "mantenimiento": {
         "ok": true,

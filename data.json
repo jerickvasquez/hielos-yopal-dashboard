@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-12T04:00:28.517439",
-  "generado_en_epoch": 1797066028,
+  "generado_en": "2026-12-12T04:10:10.523617",
+  "generado_en_epoch": 1797066610,
   "dias": [
     {
       "fecha": "2026-12-11",
@@ -15,12 +15,12 @@
         {
           "canal": "1",
           "clase": "bloque_pequeno",
-          "unidades": 108
+          "unidades": 112
         },
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 32
+          "unidades": 28
         }
       ],
       "despachos": [
@@ -702,17 +702,17 @@
         },
         {
           "hora": "2026-12-12T03:57:39.968498",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "clase": "bloque_pequeno",
+          "planta": "3",
           "bloques": 4,
           "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
+          "planta_fuente": "color",
           "continuacion": true,
-          "gap_anterior_seg": 20762.3,
+          "gap_anterior_seg": 250.5,
           "gap_sospechoso": false
         }
       ],
@@ -729,8 +729,8 @@
         },
         {
           "planta": "3",
-          "despachos": 7,
-          "bloques": 28
+          "despachos": 8,
+          "bloques": 32
         },
         {
           "planta": "4",
@@ -739,8 +739,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 16,
-          "bloques": 64
+          "despachos": 15,
+          "bloques": 60
         }
       ],
       "por_clase": [
@@ -753,14 +753,14 @@
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
-          "despachos": 27,
-          "bloques": 108
+          "despachos": 28,
+          "bloques": 112
         },
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 8,
-          "bloques": 32
+          "despachos": 7,
+          "bloques": 28
         }
       ],
       "anomalia": {
@@ -768,8 +768,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1321,
-        "minutos_esperados": 1320,
+        "minutos_cubiertos": 1330,
+        "minutos_esperados": 1330,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -66541,8 +66541,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-12T04:00:07.583697",
-        "fraccion_baja_confianza_reciente": 0.06
+        "ultimo_heartbeat": "2026-12-12T04:09:44.246667",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -66562,7 +66562,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-12T03:58:05.301047"
+        "actualizado_en": "2026-12-12T04:00:36.819839"
       },
       "mantenimiento": {
         "ok": true,
@@ -66577,12 +66577,12 @@
       "clips": {
         "ok": true,
         "mensaje": "1069 clips disponibles en la pagina (1 nuevos), 35 en cola para las proximas corridas. Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
-        "actualizado_en": "2026-12-12T03:55:50.450979"
+        "actualizado_en": "2026-12-12T04:01:07.248799"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-12T04:00:15.536428"
+        "actualizado_en": "2026-12-12T04:10:03.437676"
       },
       "planilla": {
         "ok": true,
@@ -66598,7 +66598,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-12T03:59:01"
+        "actualizado_en": "2026-12-12T04:09:02"
       }
     }
   }

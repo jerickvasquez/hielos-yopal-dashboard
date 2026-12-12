@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-12T12:00:19.400092",
-  "generado_en_epoch": 1797094819,
+  "generado_en": "2026-12-12T12:02:21.304401",
+  "generado_en_epoch": 1797094941,
   "dias": [
     {
       "fecha": "2026-12-12",
@@ -10,7 +10,7 @@
         {
           "canal": "1",
           "clase": "bloque_pequeno",
-          "unidades": 52
+          "unidades": 56
         },
         {
           "canal": "1",
@@ -217,16 +217,30 @@
         },
         {
           "hora": "2026-12-12T11:54:09.022804",
+          "clase": "bloque_pequeno",
+          "planta": "3",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 11382.7,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-12T12:02:04.313197",
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": true,
+          "evidencia": false,
           "por_revisar": false,
           "motivo_revision": null,
           "tamano": "sin_dato",
           "planta_deducida": false,
           "planta_fuente": null,
-          "gap_anterior_seg": 11025.5,
+          "gap_anterior_seg": 11500.8,
           "gap_sospechoso": false
         }
       ],
@@ -243,8 +257,8 @@
         },
         {
           "planta": "3",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 2,
+          "bloques": 8
         },
         {
           "planta": "desconocida",
@@ -256,8 +270,8 @@
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
-          "despachos": 13,
-          "bloques": 52
+          "despachos": 14,
+          "bloques": 56
         },
         {
           "clase": "sin_identificar",
@@ -271,9 +285,9 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 360,
-        "minutos_esperados": 360,
-        "porcentaje": 100.0,
+        "minutos_cubiertos": 361,
+        "minutos_esperados": 362,
+        "porcentaje": 99.7,
         "huecos": []
       },
       "validacion": {
@@ -67635,8 +67649,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-12T12:00:05.937986",
-        "fraccion_baja_confianza_reciente": 0.025
+        "ultimo_heartbeat": "2026-12-12T12:01:36.920798",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -67648,7 +67662,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 594.8,
+        "libre_gb": 595.3,
         "total_gb": 984.1,
         "mensaje": "595 GB libres de 984 GB."
       },
@@ -67656,7 +67670,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-12T11:54:32.174562"
+        "actualizado_en": "2026-12-12T12:00:27.590292"
       },
       "mantenimiento": {
         "ok": true,
@@ -67670,8 +67684,8 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "1038 clips disponibles en la pagina (1 nuevos), 28 en cola para las proximas corridas. Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
-        "actualizado_en": "2026-12-12T11:53:02.516300"
+        "mensaje": "1037 clips disponibles en la pagina (1 nuevos), 28 en cola para las proximas corridas. Espacio: 9.0 de 9 GB; 2 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
+        "actualizado_en": "2026-12-12T12:01:35.190438"
       },
       "vigia": {
         "ok": true,
@@ -67692,7 +67706,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-12T11:55:28"
+        "actualizado_en": "2026-12-12T12:00:29"
       }
     }
   }

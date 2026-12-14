@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-14T06:10:09.490933",
-  "generado_en_epoch": 1797246609,
+  "generado_en": "2026-12-14T06:20:10.571743",
+  "generado_en_epoch": 1797247210,
   "dias": [
     {
       "fecha": "2026-12-14",
@@ -15,12 +15,26 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 10,
-        "minutos_esperados": 10,
+        "minutos_cubiertos": 20,
+        "minutos_esperados": 20,
         "porcentaje": 100.0,
         "huecos": []
       },
-      "validacion": null
+      "validacion": {
+        "estado": "ok",
+        "mensaje": "Sin producción: nada anotado ni contado.",
+        "reportado": 0,
+        "sistema": 0,
+        "tandas": 0,
+        "tandas_ok": 0,
+        "tandas_no_verificables": 0,
+        "despachos_sin_reportar": 0,
+        "bloques_sin_reportar": 0,
+        "sin_reportar_confirmados": 0,
+        "por_anotar": 0,
+        "horas_por_anotar": [],
+        "errores_llenado": 0
+      }
     },
     {
       "fecha": "2026-12-13",
@@ -545,7 +559,7 @@
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "5 de 10 tandas no cuadran; 8 despacho(s) (32 bloques) que nadie anotó; 2 fila(s) mal llenadas; 3 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso).",
+        "mensaje": "5 de 10 tandas no cuadran; 8 despacho(s) (32 bloques) que nadie anotó; 3 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso).",
         "reportado": 92,
         "sistema": 128,
         "tandas": 10,
@@ -560,7 +574,7 @@
           "2026-12-14T04:29:21.954192",
           "2026-12-14T04:42:50.496786"
         ],
-        "errores_llenado": 2
+        "errores_llenado": 0
       }
     },
     {
@@ -68808,7 +68822,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-14T06:09:40.625365",
+        "ultimo_heartbeat": "2026-12-14T06:19:46.269425",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -68829,7 +68843,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-14T06:00:20.145814"
+        "actualizado_en": "2026-12-14T06:10:17.862952"
       },
       "mantenimiento": {
         "ok": true,
@@ -68849,12 +68863,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-14T06:10:03.511444"
+        "actualizado_en": "2026-12-14T06:20:04.419166"
       },
       "planilla": {
         "ok": true,
-        "mensaje": "Planilla leída: 238 tandas anotadas, 82 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-14T05:20:06.671226"
+        "mensaje": "Planilla leída: 240 tandas anotadas, 80 fila(s) mal llenadas.",
+        "actualizado_en": "2026-12-14T06:20:06.169109"
       },
       "atribucion": {
         "ok": true,
@@ -68865,7 +68879,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-14T06:08:42"
+        "actualizado_en": "2026-12-14T06:18:43"
       }
     }
   }

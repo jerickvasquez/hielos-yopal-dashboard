@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-16T09:00:09.731692",
-  "generado_en_epoch": 1797429609,
+  "generado_en": "2026-12-16T09:00:49.935107",
+  "generado_en_epoch": 1797429649,
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -10,7 +10,7 @@
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 8
+          "unidades": 12
         }
       ],
       "despachos": [
@@ -41,21 +41,35 @@
           "planta_fuente": null,
           "gap_anterior_seg": 394.0,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-16T09:00:35.887085",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 4728.6,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
         {
           "planta": "desconocida",
-          "despachos": 2,
-          "bloques": 8
+          "despachos": 3,
+          "bloques": 12
         }
       ],
       "por_clase": [
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 2,
-          "bloques": 8
+          "despachos": 3,
+          "bloques": 12
         }
       ],
       "anomalia": {
@@ -70463,7 +70477,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-16T08:50:18.409925"
+        "actualizado_en": "2026-12-16T09:00:18.231758"
       },
       "mantenimiento": {
         "ok": true,

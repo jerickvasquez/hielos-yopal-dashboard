@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-15T19:10:09.887536",
-  "generado_en_epoch": 1797379809,
+  "generado_en": "2026-12-15T19:20:10.971602",
+  "generado_en_epoch": 1797380410,
   "dias": [
     {
       "fecha": "2026-12-15",
@@ -609,30 +609,25 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 791,
-        "minutos_esperados": 790,
+        "minutos_cubiertos": 800,
+        "minutos_esperados": 800,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
-        "estado": "sin_registro",
-        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 104 bloques.",
+        "estado": "inconsistencias",
+        "mensaje": "38 despacho(s) (152 bloques) que nadie anotó; 9 fila(s) mal llenadas.",
         "reportado": 0,
-        "sistema": 104,
+        "sistema": 152,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 26,
-        "bloques_sin_reportar": 104,
-        "sin_reportar_confirmados": 22,
-        "por_anotar": 4,
-        "horas_por_anotar": [
-          "2026-12-15T13:46:09.143365",
-          "2026-12-15T13:54:53.765718",
-          "2026-12-15T14:01:45.553482",
-          "2026-12-15T14:16:58.727387"
-        ],
-        "errores_llenado": 0
+        "despachos_sin_reportar": 38,
+        "bloques_sin_reportar": 152,
+        "sin_reportar_confirmados": 38,
+        "por_anotar": 0,
+        "horas_por_anotar": [],
+        "errores_llenado": 9
       }
     },
     {
@@ -1395,18 +1390,18 @@
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "6 de 15 tandas no cuadran; 14 despacho(s) (56 bloques) que nadie anotó; 1 fila(s) mal llenadas; 1 tanda(s) de noche/madrugada no se pueden verificar todavía (el conteo de noche está en ajuste).",
-        "reportado": 120,
+        "mensaje": "5 de 16 tandas no cuadran; 1 tanda(s) de noche/madrugada no se pueden verificar todavía (el conteo de noche está en ajuste).",
+        "reportado": 192,
         "sistema": 192,
-        "tandas": 15,
-        "tandas_ok": 8,
+        "tandas": 16,
+        "tandas_ok": 10,
         "tandas_no_verificables": 1,
-        "despachos_sin_reportar": 14,
-        "bloques_sin_reportar": 56,
-        "sin_reportar_confirmados": 14,
+        "despachos_sin_reportar": 0,
+        "bloques_sin_reportar": 0,
+        "sin_reportar_confirmados": 0,
         "por_anotar": 0,
         "horas_por_anotar": [],
-        "errores_llenado": 1
+        "errores_llenado": 0
       }
     },
     {
@@ -70191,7 +70186,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-15T19:10:02.685594",
+        "ultimo_heartbeat": "2026-12-15T19:20:08.847432",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -70212,7 +70207,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-15T19:00:19.352819"
+        "actualizado_en": "2026-12-15T19:10:18.185847"
       },
       "mantenimiento": {
         "ok": true,
@@ -70232,12 +70227,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-15T19:10:03.945557"
+        "actualizado_en": "2026-12-15T19:20:04.729982"
       },
       "planilla": {
-        "ok": false,
-        "mensaje": "No se pudo leer la planilla: HTTPSConnectionPool(host='docs.google.com', port=443): Max retries exceeded with url: /spreadsheets/d/1WGQdZCyKGi079kopEQ-AzPJNAYQfgPQMl7jAxp1L-nQ/export?format=xlsx (Caused by NameResolutionError(\"HTTPSConnection(host='docs.google.com', port=443): Failed to resolve 'docs.google.com' ([Errno 11002] getaddrinfo failed)\"))",
-        "actualizado_en": "2026-12-15T18:20:12.655058"
+        "ok": true,
+        "mensaje": "Planilla leída: 256 tandas anotadas, 89 fila(s) mal llenadas.",
+        "actualizado_en": "2026-12-15T19:20:06.739209"
       },
       "atribucion": {
         "ok": true,
@@ -70248,7 +70243,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-15T19:07:39"
+        "actualizado_en": "2026-12-15T19:17:40"
       }
     }
   }

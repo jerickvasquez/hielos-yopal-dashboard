@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-17T09:14:25.931234",
-  "generado_en_epoch": 1797516865,
+  "generado_en": "2026-12-17T09:20:10.075099",
+  "generado_en_epoch": 1797517210,
   "dias": [
     {
       "fecha": "2026-12-17",
@@ -155,7 +155,7 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
           "tamano": "sin_dato",
@@ -207,28 +207,33 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 188,
-        "minutos_esperados": 194,
-        "porcentaje": 96.9,
+        "minutos_cubiertos": 195,
+        "minutos_esperados": 200,
+        "porcentaje": 97.5,
         "huecos": []
       },
       "validacion": {
         "estado": "sin_registro",
-        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 16 bloques.",
+        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 40 bloques.",
         "reportado": 0,
-        "sistema": 16,
+        "sistema": 40,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 4,
-        "bloques_sin_reportar": 16,
-        "sin_reportar_confirmados": 0,
-        "por_anotar": 4,
+        "despachos_sin_reportar": 10,
+        "bloques_sin_reportar": 40,
+        "sin_reportar_confirmados": 1,
+        "por_anotar": 9,
         "horas_por_anotar": [
-          "2026-12-17T06:25:38.071722",
           "2026-12-17T07:55:32.665451",
           "2026-12-17T08:05:54.051843",
-          "2026-12-17T08:16:56.354134"
+          "2026-12-17T08:16:56.354134",
+          "2026-12-17T08:35:19.484377",
+          "2026-12-17T08:42:28.847962",
+          "2026-12-17T08:50:52.665728",
+          "2026-12-17T08:58:52.081792",
+          "2026-12-17T09:06:20.073105",
+          "2026-12-17T09:14:13.818545"
         ],
         "errores_llenado": 0
       }
@@ -71363,8 +71368,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-17T09:13:44.933882",
-        "fraccion_baja_confianza_reciente": 0.0
+        "ultimo_heartbeat": "2026-12-17T09:20:07.033509",
+        "fraccion_baja_confianza_reciente": 0.015
       }
     ],
     "procesamiento_diario": {
@@ -71376,7 +71381,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 569.4,
+        "libre_gb": 569.3,
         "total_gb": 984.1,
         "mensaje": "569 GB libres de 984 GB."
       },
@@ -71384,7 +71389,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-17T09:10:17.406189"
+        "actualizado_en": "2026-12-17T09:14:34.893052"
       },
       "mantenimiento": {
         "ok": true,
@@ -71398,18 +71403,18 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "983 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
-        "actualizado_en": "2026-12-17T09:09:00.820779"
+        "mensaje": "984 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB.",
+        "actualizado_en": "2026-12-17T09:15:56.333751"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-17T09:10:02.967490"
+        "actualizado_en": "2026-12-17T09:20:03.791196"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 289 tandas anotadas, 80 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-17T08:20:05.895976"
+        "actualizado_en": "2026-12-17T09:20:05.788344"
       },
       "atribucion": {
         "ok": true,
@@ -71420,7 +71425,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-17T09:12:21"
+        "actualizado_en": "2026-12-17T09:17:22"
       }
     }
   }

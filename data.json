@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-16T19:11:20.877446",
-  "generado_en_epoch": 1797466280,
+  "generado_en": "2026-12-16T19:20:35.695642",
+  "generado_en_epoch": 1797466835,
   "dias": [
     {
       "fecha": "2026-12-16",
@@ -421,10 +421,10 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_sin_confirmar",
           "planta_deducida": false,
           "planta_fuente": null,
           "gap_anterior_seg": 35832.6,
@@ -478,17 +478,17 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 792,
-        "minutos_esperados": 791,
+        "minutos_cubiertos": 801,
+        "minutos_esperados": 800,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
-        "estado": "ok",
-        "mensaje": "Sin producción: nada anotado ni contado.",
-        "reportado": 0,
+        "estado": "inconsistencias",
+        "mensaje": "8 de 8 tandas no cuadran.",
+        "reportado": 112,
         "sistema": 0,
-        "tandas": 0,
+        "tandas": 8,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
         "despachos_sin_reportar": 0,
@@ -1289,7 +1289,7 @@
         "estado": "inconsistencias",
         "mensaje": "2 de 8 tandas no cuadran; 38 despacho(s) (152 bloques) que nadie anotó; 9 fila(s) mal llenadas; 1 tanda(s) de noche/madrugada no se pueden verificar todavía (el conteo de noche está en ajuste).",
         "reportado": 48,
-        "sistema": 312,
+        "sistema": 316,
         "tandas": 8,
         "tandas_ok": 5,
         "tandas_no_verificables": 1,
@@ -70857,7 +70857,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-16T19:11:02.143733",
+        "ultimo_heartbeat": "2026-12-16T19:20:31.849656",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -70878,7 +70878,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-16T19:10:25.943045"
+        "actualizado_en": "2026-12-16T19:11:40.404807"
       },
       "mantenimiento": {
         "ok": true,
@@ -70888,22 +70888,22 @@
       "informes": {
         "ok": true,
         "mensaje": "Informe(s) 2026-12-15, 2026-12-16 publicados; 90 informes disponibles para descargar.",
-        "actualizado_en": "2026-12-16T18:20:45.811320"
+        "actualizado_en": "2026-12-16T19:20:29.711146"
       },
       "clips": {
         "ok": true,
-        "mensaje": "982 clips disponibles en la pagina (0 nuevos). Espacio: 9.0 de 9 GB.",
-        "actualizado_en": "2026-12-16T18:40:12.734002"
+        "mensaje": "983 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB.",
+        "actualizado_en": "2026-12-16T19:13:16.174362"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-16T19:10:04.217753"
+        "actualizado_en": "2026-12-16T19:20:05.428407"
       },
       "planilla": {
         "ok": true,
-        "mensaje": "Planilla leída: 264 tandas anotadas, 89 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-16T18:20:13.403634"
+        "mensaje": "Planilla leída: 272 tandas anotadas, 89 fila(s) mal llenadas.",
+        "actualizado_en": "2026-12-16T19:20:07.142248"
       },
       "atribucion": {
         "ok": true,
@@ -70914,7 +70914,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-16T19:10:47"
+        "actualizado_en": "2026-12-16T19:15:48"
       }
     }
   }

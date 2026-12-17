@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-17T16:00:11.364616",
-  "generado_en_epoch": 1797541211,
+  "generado_en": "2026-12-17T16:04:44.236909",
+  "generado_en_epoch": 1797541484,
   "dias": [
     {
       "fecha": "2026-12-17",
@@ -20,7 +20,7 @@
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 32
+          "unidades": 36
         }
       ],
       "despachos": [
@@ -415,6 +415,20 @@
           "planta_fuente": "color",
           "gap_anterior_seg": 11724.9,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-17T16:04:32.217283",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 6979.1,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
@@ -435,8 +449,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 8,
-          "bloques": 32
+          "despachos": 9,
+          "bloques": 36
         }
       ],
       "por_clase": [
@@ -455,8 +469,8 @@
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 8,
-          "bloques": 32
+          "despachos": 9,
+          "bloques": 36
         }
       ],
       "anomalia": {
@@ -464,9 +478,9 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 594,
-        "minutos_esperados": 600,
-        "porcentaje": 99.0,
+        "minutos_cubiertos": 599,
+        "minutos_esperados": 604,
+        "porcentaje": 99.2,
         "huecos": []
       },
       "validacion": {
@@ -71619,7 +71633,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-17T15:59:55.075772",
+        "ultimo_heartbeat": "2026-12-17T16:04:28.353695",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -71640,7 +71654,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-17T15:50:17.252328"
+        "actualizado_en": "2026-12-17T16:00:19.860658"
       },
       "mantenimiento": {
         "ok": true,
@@ -71676,7 +71690,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-17T15:58:08"
+        "actualizado_en": "2026-12-17T16:03:08"
       }
     }
   }

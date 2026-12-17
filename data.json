@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-17T10:40:09.982110",
-  "generado_en_epoch": 1797522009,
+  "generado_en": "2026-12-17T10:41:57.146679",
+  "generado_en_epoch": 1797522117,
   "dias": [
     {
       "fecha": "2026-12-17",
@@ -20,7 +20,7 @@
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 12
+          "unidades": 16
         }
       ],
       "despachos": [
@@ -303,6 +303,20 @@
           "planta_fuente": "color",
           "gap_anterior_seg": 376.2,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-17T10:41:45.078102",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 8688.7,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
@@ -318,8 +332,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 3,
-          "bloques": 12
+          "despachos": 4,
+          "bloques": 16
         }
       ],
       "por_clase": [
@@ -338,8 +352,8 @@
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 3,
-          "bloques": 12
+          "despachos": 4,
+          "bloques": 16
         }
       ],
       "anomalia": {
@@ -347,9 +361,9 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 274,
-        "minutos_esperados": 280,
-        "porcentaje": 97.9,
+        "minutos_cubiertos": 276,
+        "minutos_esperados": 281,
+        "porcentaje": 98.2,
         "huecos": []
       },
       "validacion": {
@@ -71516,7 +71530,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-17T10:39:46.472782",
+        "ultimo_heartbeat": "2026-12-17T10:41:17.065476",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -71537,7 +71551,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-17T10:34:42.454072"
+        "actualizado_en": "2026-12-17T10:40:18.646794"
       },
       "mantenimiento": {
         "ok": true,
@@ -71551,8 +71565,8 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "983 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB; 2 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
-        "actualizado_en": "2026-12-17T10:39:02.447529"
+        "mensaje": "983 clips disponibles en la pagina (0 nuevos). Espacio: 9.0 de 9 GB.",
+        "actualizado_en": "2026-12-17T10:40:11.472449"
       },
       "vigia": {
         "ok": true,

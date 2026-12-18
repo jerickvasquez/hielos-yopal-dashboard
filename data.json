@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-18T08:40:10.413431",
-  "generado_en_epoch": 1797601210,
+  "generado_en": "2026-12-18T08:40:30.310058",
+  "generado_en_epoch": 1797601230,
   "dias": [
     {
       "fecha": "2026-12-18",
@@ -15,7 +15,7 @@
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 4
+          "unidades": 8
         }
       ],
       "despachos": [
@@ -46,6 +46,20 @@
           "planta_fuente": null,
           "gap_anterior_seg": null,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-18T08:40:16.053913",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": 186.9,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
@@ -56,8 +70,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 2,
+          "bloques": 8
         }
       ],
       "por_clase": [
@@ -70,8 +84,8 @@
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 1,
-          "bloques": 4
+          "despachos": 2,
+          "bloques": 8
         }
       ],
       "anomalia": {
@@ -72053,7 +72067,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 569.6,
+        "libre_gb": 569.5,
         "total_gb": 984.1,
         "mensaje": "570 GB libres de 984 GB."
       },
@@ -72061,7 +72075,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-18T08:37:30.602665"
+        "actualizado_en": "2026-12-18T08:40:18.249222"
       },
       "mantenimiento": {
         "ok": true,

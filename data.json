@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-19T19:16:38.077550",
-  "generado_en_epoch": 1797725798,
+  "generado_en": "2026-12-19T19:20:12.003706",
+  "generado_en_epoch": 1797726012,
   "dias": [
     {
       "fecha": "2026-12-19",
@@ -10,12 +10,12 @@
         {
           "canal": "1",
           "clase": "bloque_pequeno",
-          "unidades": 20
+          "unidades": 24
         },
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 24
+          "unidades": 20
         }
       ],
       "despachos": [
@@ -161,24 +161,24 @@
         },
         {
           "hora": "2026-12-19T19:16:24.835958",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "clase": "bloque_pequeno",
+          "planta": "1",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
-          "gap_anterior_seg": 28513.0,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 17339.0,
           "gap_sospechoso": false
         }
       ],
       "por_planta": [
         {
           "planta": "1",
-          "despachos": 3,
-          "bloques": 12
+          "despachos": 4,
+          "bloques": 16
         },
         {
           "planta": "3",
@@ -187,22 +187,22 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 7,
-          "bloques": 28
+          "despachos": 6,
+          "bloques": 24
         }
       ],
       "por_clase": [
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
-          "despachos": 5,
-          "bloques": 20
+          "despachos": 6,
+          "bloques": 24
         },
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 6,
-          "bloques": 24
+          "despachos": 5,
+          "bloques": 20
         }
       ],
       "anomalia": {
@@ -210,24 +210,26 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 797,
-        "minutos_esperados": 796,
+        "minutos_cubiertos": 800,
+        "minutos_esperados": 800,
         "porcentaje": 100.0,
         "huecos": []
       },
       "validacion": {
         "estado": "sin_registro",
-        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 40 bloques.",
+        "mensaje": "Nadie anotó producción en la planilla; el sistema contó 44 bloques.",
         "reportado": 0,
-        "sistema": 40,
+        "sistema": 44,
         "tandas": 0,
         "tandas_ok": 0,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 10,
-        "bloques_sin_reportar": 40,
+        "despachos_sin_reportar": 11,
+        "bloques_sin_reportar": 44,
         "sin_reportar_confirmados": 10,
-        "por_anotar": 0,
-        "horas_por_anotar": [],
+        "por_anotar": 1,
+        "horas_por_anotar": [
+          "2026-12-19T19:16:24.835958"
+        ],
         "errores_llenado": 0
       }
     },
@@ -72706,7 +72708,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-19T19:16:10.836906",
+        "ultimo_heartbeat": "2026-12-19T19:19:48.486930",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -72719,7 +72721,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 570.9,
+        "libre_gb": 570.7,
         "total_gb": 984.1,
         "mensaje": "571 GB libres de 984 GB."
       },
@@ -72727,7 +72729,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-19T19:10:17.453287"
+        "actualizado_en": "2026-12-19T19:16:45.906882"
       },
       "mantenimiento": {
         "ok": true,
@@ -72747,12 +72749,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-19T19:10:03.478712"
+        "actualizado_en": "2026-12-19T19:20:04.499756"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 313 tandas anotadas, 81 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-19T18:20:06.496554"
+        "actualizado_en": "2026-12-19T19:20:06.863499"
       },
       "atribucion": {
         "ok": true,
@@ -72763,7 +72765,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-19T19:12:04"
+        "actualizado_en": "2026-12-19T19:17:05"
       }
     }
   }

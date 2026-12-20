@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-19T22:03:22.849358",
-  "generado_en_epoch": 1797735802,
+  "generado_en": "2026-12-19T22:10:09.794904",
+  "generado_en_epoch": 1797736209,
   "dias": [
     {
       "fecha": "2026-12-19",
@@ -10,12 +10,12 @@
         {
           "canal": "1",
           "clase": "bloque_pequeno",
-          "unidades": 28
+          "unidades": 32
         },
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 28
+          "unidades": 24
         }
       ],
       "despachos": [
@@ -203,16 +203,16 @@
         },
         {
           "hora": "2026-12-19T22:03:08.512997",
-          "clase": "sin_identificar",
+          "clase": "bloque_pequeno",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "discrepancia",
           "planta_deducida": false,
           "planta_fuente": null,
-          "gap_anterior_seg": 8980.2,
+          "gap_anterior_seg": 48271.0,
           "gap_sospechoso": false
         }
       ],
@@ -237,14 +237,14 @@
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
-          "despachos": 7,
-          "bloques": 28
+          "despachos": 8,
+          "bloques": 32
         },
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 7,
-          "bloques": 28
+          "despachos": 6,
+          "bloques": 24
         }
       ],
       "anomalia": {
@@ -252,8 +252,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 964,
-        "minutos_esperados": 963,
+        "minutos_cubiertos": 971,
+        "minutos_esperados": 970,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -72752,7 +72752,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-19T22:03:00.096690",
+        "ultimo_heartbeat": "2026-12-19T22:10:06.055278",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -72773,7 +72773,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-19T22:00:19.680186"
+        "actualizado_en": "2026-12-19T22:03:31.522567"
       },
       "mantenimiento": {
         "ok": true,
@@ -72787,13 +72787,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "992 clips disponibles en la pagina (0 nuevos). Espacio: 9.0 de 9 GB.",
-        "actualizado_en": "2026-12-19T21:40:07.700151"
+        "mensaje": "992 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
+        "actualizado_en": "2026-12-19T22:04:54.836882"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-19T22:00:04.959208"
+        "actualizado_en": "2026-12-19T22:10:03.517579"
       },
       "planilla": {
         "ok": true,
@@ -72809,7 +72809,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-19T22:02:18"
+        "actualizado_en": "2026-12-19T22:07:18"
       }
     }
   }

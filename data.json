@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-22T02:12:12.941327",
-  "generado_en_epoch": 1797923532,
+  "generado_en": "2026-12-22T02:20:10.638789",
+  "generado_en_epoch": 1797924010,
   "dias": [
     {
       "fecha": "2026-12-21",
@@ -532,10 +532,10 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_sin_confirmar",
           "planta_deducida": false,
           "planta_fuente": null,
           "continuacion": true,
@@ -595,28 +595,34 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1204,
-        "minutos_esperados": 1212,
-        "porcentaje": 99.3,
+        "minutos_cubiertos": 1213,
+        "minutos_esperados": 1220,
+        "porcentaje": 99.4,
         "huecos": []
       },
       "validacion": {
         "estado": "inconsistencias",
-        "mensaje": "1 de 4 tandas no cuadran; 19 despacho(s) (76 bloques) que nadie anotó; 4 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso).",
+        "mensaje": "1 de 4 tandas no cuadran; 19 despacho(s) (76 bloques) que nadie anotó; 10 despacho(s) de las últimas horas todavía sin anotar (la tanda puede seguir en curso).",
         "reportado": 32,
-        "sistema": 120,
+        "sistema": 144,
         "tandas": 4,
         "tandas_ok": 3,
         "tandas_no_verificables": 0,
-        "despachos_sin_reportar": 23,
-        "bloques_sin_reportar": 92,
+        "despachos_sin_reportar": 29,
+        "bloques_sin_reportar": 116,
         "sin_reportar_confirmados": 19,
-        "por_anotar": 4,
+        "por_anotar": 10,
         "horas_por_anotar": [
           "2026-12-22T00:51:08.350522",
           "2026-12-22T00:58:11.154551",
           "2026-12-22T01:05:48.176187",
-          "2026-12-22T01:19:50.011982"
+          "2026-12-22T01:19:50.011982",
+          "2026-12-22T01:29:57.836377",
+          "2026-12-22T01:37:33.247447",
+          "2026-12-22T01:49:31.217261",
+          "2026-12-22T01:57:18.464504",
+          "2026-12-22T02:04:59.509013",
+          "2026-12-22T02:12:00.200087"
         ],
         "errores_llenado": 0
       }
@@ -74295,7 +74301,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-22T02:11:55.498841",
+        "ultimo_heartbeat": "2026-12-22T02:20:00.744452",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -74316,7 +74322,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-22T02:10:17.651407"
+        "actualizado_en": "2026-12-22T02:12:21.991606"
       },
       "mantenimiento": {
         "ok": true,
@@ -74331,17 +74337,17 @@
       "clips": {
         "ok": true,
         "mensaje": "974 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
-        "actualizado_en": "2026-12-22T02:06:53.121337"
+        "actualizado_en": "2026-12-22T02:13:35.089847"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-22T02:10:03.196818"
+        "actualizado_en": "2026-12-22T02:20:04.005785"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 348 tandas anotadas, 82 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-22T01:20:06.479257"
+        "actualizado_en": "2026-12-22T02:20:05.926704"
       },
       "atribucion": {
         "ok": true,
@@ -74352,7 +74358,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-22T02:10:21"
+        "actualizado_en": "2026-12-22T02:15:21"
       }
     }
   }

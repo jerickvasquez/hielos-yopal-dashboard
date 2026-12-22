@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-21T21:50:09.014079",
-  "generado_en_epoch": 1797907809,
+  "generado_en": "2026-12-21T22:00:12.360132",
+  "generado_en_epoch": 1797908412,
   "dias": [
     {
       "fecha": "2026-12-21",
@@ -369,9 +369,9 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 947,
-        "minutos_esperados": 950,
-        "porcentaje": 99.7,
+        "minutos_cubiertos": 958,
+        "minutos_esperados": 960,
+        "porcentaje": 99.8,
         "huecos": []
       },
       "validacion": {
@@ -74059,16 +74059,16 @@
   ],
   "estado": {
     "dvr": {
-      "ok": true,
-      "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-21T20:00:03.889985"
+      "ok": false,
+      "mensaje": "ATENCION: la grabacion del DVR estaba APAGADA y se reactivo automaticamente (Enable=True, franjas activas 8/8). Alguien con acceso de admin la desactivo -- revisar el equipo.",
+      "verificado_en": "2026-12-21T22:00:04.978292"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-21T21:49:54.528232",
+        "ultimo_heartbeat": "2026-12-21T22:00:00.504695",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -74089,7 +74089,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-21T21:40:19.481788"
+        "actualizado_en": "2026-12-21T21:50:16.810746"
       },
       "mantenimiento": {
         "ok": true,
@@ -74109,7 +74109,7 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-21T21:50:02.629379"
+        "actualizado_en": "2026-12-21T22:00:04.402915"
       },
       "planilla": {
         "ok": true,
@@ -74125,7 +74125,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-21T21:46:41"
+        "actualizado_en": "2026-12-21T21:56:42"
       }
     }
   }

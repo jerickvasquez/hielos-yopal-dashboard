@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-22T14:30:09.827002",
-  "generado_en_epoch": 1797967809,
+  "generado_en": "2026-12-22T14:40:10.648279",
+  "generado_en_epoch": 1797968410,
   "dias": [
     {
       "fecha": "2026-12-22",
@@ -10,12 +10,12 @@
         {
           "canal": "1",
           "clase": "bloque_pequeno",
-          "unidades": 44
+          "unidades": 48
         },
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 16
+          "unidades": 12
         }
       ],
       "despachos": [
@@ -217,24 +217,24 @@
         },
         {
           "hora": "2026-12-22T14:21:51.282096",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "clase": "bloque_pequeno",
+          "planta": "1",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
-          "gap_anterior_seg": 17450.3,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 15194.9,
           "gap_sospechoso": false
         }
       ],
       "por_planta": [
         {
           "planta": "1",
-          "despachos": 2,
-          "bloques": 8
+          "despachos": 3,
+          "bloques": 12
         },
         {
           "planta": "2",
@@ -243,22 +243,22 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 7,
-          "bloques": 28
+          "despachos": 6,
+          "bloques": 24
         }
       ],
       "por_clase": [
         {
           "clase": "bloque_pequeno",
           "etiqueta": "Pequeño",
-          "despachos": 11,
-          "bloques": 44
+          "despachos": 12,
+          "bloques": 48
         },
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 4,
-          "bloques": 16
+          "despachos": 3,
+          "bloques": 12
         }
       ],
       "anomalia": {
@@ -266,8 +266,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 510,
-        "minutos_esperados": 510,
+        "minutos_cubiertos": 520,
+        "minutos_esperados": 520,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -74740,7 +74740,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-22T14:29:49.011652",
+        "ultimo_heartbeat": "2026-12-22T14:39:55.920171",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -74753,7 +74753,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 558.7,
+        "libre_gb": 558.6,
         "total_gb": 984.1,
         "mensaje": "559 GB libres de 984 GB."
       },
@@ -74761,7 +74761,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-22T14:22:12.387434"
+        "actualizado_en": "2026-12-22T14:30:18.598310"
       },
       "mantenimiento": {
         "ok": true,
@@ -74776,12 +74776,12 @@
       "clips": {
         "ok": true,
         "mensaje": "975 clips disponibles en la pagina (0 nuevos). Espacio: 9.0 de 9 GB.",
-        "actualizado_en": "2026-12-22T13:40:07.312966"
+        "actualizado_en": "2026-12-22T14:40:07.487074"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-22T14:30:03.401811"
+        "actualizado_en": "2026-12-22T14:40:04.149467"
       },
       "planilla": {
         "ok": true,
@@ -74797,7 +74797,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-22T14:26:17"
+        "actualizado_en": "2026-12-22T14:36:17"
       }
     }
   }

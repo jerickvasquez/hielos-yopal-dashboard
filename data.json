@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-23T01:00:17.580767",
-  "generado_en_epoch": 1798005617,
+  "generado_en": "2026-12-23T01:10:02.717085",
+  "generado_en_epoch": 1798006202,
   "dias": [
     {
       "fecha": "2026-12-22",
@@ -10,7 +10,7 @@
         {
           "canal": "1",
           "clase": "bloque_grande",
-          "unidades": 36
+          "unidades": 40
         },
         {
           "canal": "1",
@@ -466,17 +466,32 @@
         },
         {
           "hora": "2026-12-23T00:58:40.955732",
+          "clase": "bloque_grande",
+          "planta": "4",
+          "bloques": 4,
+          "evidencia": true,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "color_y_forma",
+          "planta_deducida": false,
+          "planta_fuente": "color",
+          "continuacion": true,
+          "gap_anterior_seg": 388.6,
+          "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-23T01:09:49.395733",
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": true,
+          "evidencia": false,
           "por_revisar": false,
           "motivo_revision": null,
           "tamano": "sin_dato",
           "planta_deducida": false,
           "planta_fuente": null,
           "continuacion": true,
-          "gap_anterior_seg": 9085.1,
+          "gap_anterior_seg": 9753.6,
           "gap_sospechoso": false
         }
       ],
@@ -498,8 +513,8 @@
         },
         {
           "planta": "4",
-          "despachos": 9,
-          "bloques": 36
+          "despachos": 10,
+          "bloques": 40
         },
         {
           "planta": "desconocida",
@@ -511,8 +526,8 @@
         {
           "clase": "bloque_grande",
           "etiqueta": "Grande",
-          "despachos": 9,
-          "bloques": 36
+          "despachos": 10,
+          "bloques": 40
         },
         {
           "clase": "bloque_pequeno",
@@ -532,8 +547,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 1141,
-        "minutos_esperados": 1140,
+        "minutos_cubiertos": 1150,
+        "minutos_esperados": 1150,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -75015,8 +75030,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-23T01:00:07.962839",
-        "fraccion_baja_confianza_reciente": 0.035
+        "ultimo_heartbeat": "2026-12-23T01:09:45.031249",
+        "fraccion_baja_confianza_reciente": 0.005
       }
     ],
     "procesamiento_diario": {
@@ -75028,7 +75043,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 555.8,
+        "libre_gb": 555.7,
         "total_gb": 984.1,
         "mensaje": "556 GB libres de 984 GB."
       },
@@ -75036,7 +75051,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-23T00:59:01.734252"
+        "actualizado_en": "2026-12-23T01:00:26.461350"
       },
       "mantenimiento": {
         "ok": true,
@@ -75051,12 +75066,12 @@
       "clips": {
         "ok": true,
         "mensaje": "976 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
-        "actualizado_en": "2026-12-23T00:54:45.098864"
+        "actualizado_en": "2026-12-23T01:00:48.828218"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-23T01:00:03.428768"
+        "actualizado_en": "2026-12-23T01:10:02.541111"
       },
       "planilla": {
         "ok": true,
@@ -75072,7 +75087,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-23T00:56:58"
+        "actualizado_en": "2026-12-23T01:06:59"
       }
     }
   }

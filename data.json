@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-24T06:10:09.703150",
-  "generado_en_epoch": 1798110609,
+  "generado_en": "2026-12-24T06:20:10.836697",
+  "generado_en_epoch": 1798111210,
   "dias": [
     {
       "fecha": "2026-12-24",
@@ -15,12 +15,26 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 11,
-        "minutos_esperados": 10,
+        "minutos_cubiertos": 20,
+        "minutos_esperados": 20,
         "porcentaje": 100.0,
         "huecos": []
       },
-      "validacion": null
+      "validacion": {
+        "estado": "ok",
+        "mensaje": "Sin producción: nada anotado ni contado.",
+        "reportado": 0,
+        "sistema": 0,
+        "tandas": 0,
+        "tandas_ok": 0,
+        "tandas_no_verificables": 0,
+        "despachos_sin_reportar": 0,
+        "bloques_sin_reportar": 0,
+        "sin_reportar_confirmados": 0,
+        "por_anotar": 0,
+        "horas_por_anotar": [],
+        "errores_llenado": 0
+      }
     },
     {
       "fecha": "2026-12-23",
@@ -75770,7 +75784,7 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-24T06:10:05.401403",
+        "ultimo_heartbeat": "2026-12-24T06:19:43.427594",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -75791,7 +75805,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-24T06:00:20.355943"
+        "actualizado_en": "2026-12-24T06:10:17.630770"
       },
       "mantenimiento": {
         "ok": true,
@@ -75811,12 +75825,12 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-24T06:10:03.151801"
+        "actualizado_en": "2026-12-24T06:20:04.037509"
       },
       "planilla": {
         "ok": true,
         "mensaje": "Planilla leída: 381 tandas anotadas, 81 fila(s) mal llenadas.",
-        "actualizado_en": "2026-12-24T05:20:05.880352"
+        "actualizado_en": "2026-12-24T06:20:06.002774"
       },
       "atribucion": {
         "ok": true,
@@ -75827,7 +75841,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-24T06:09:21"
+        "actualizado_en": "2026-12-24T06:19:21"
       }
     }
   }

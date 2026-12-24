@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-24T07:55:35.910461",
-  "generado_en_epoch": 1798116935,
+  "generado_en": "2026-12-24T08:00:14.877752",
+  "generado_en_epoch": 1798117214,
   "dias": [
     {
       "fecha": "2026-12-24",
@@ -9,8 +9,13 @@
       "consolidado": [
         {
           "canal": "1",
+          "clase": "bloque_pequeno",
+          "unidades": 4
+        },
+        {
+          "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 8
+          "unidades": 4
         }
       ],
       "despachos": [
@@ -30,32 +35,43 @@
         },
         {
           "hora": "2026-12-24T07:55:22.389582",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "clase": "bloque_pequeno",
+          "planta": "3",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
-          "gap_anterior_seg": 237.4,
+          "planta_fuente": "color",
+          "gap_anterior_seg": null,
           "gap_sospechoso": false
         }
       ],
       "por_planta": [
         {
+          "planta": "3",
+          "despachos": 1,
+          "bloques": 4
+        },
+        {
           "planta": "desconocida",
-          "despachos": 2,
-          "bloques": 8
+          "despachos": 1,
+          "bloques": 4
         }
       ],
       "por_clase": [
         {
+          "clase": "bloque_pequeno",
+          "etiqueta": "Pequeño",
+          "despachos": 1,
+          "bloques": 4
+        },
+        {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 2,
-          "bloques": 8
+          "despachos": 1,
+          "bloques": 4
         }
       ],
       "anomalia": {
@@ -63,8 +79,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 115,
-        "minutos_esperados": 115,
+        "minutos_cubiertos": 120,
+        "minutos_esperados": 120,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -75825,14 +75841,14 @@
     "dvr": {
       "ok": true,
       "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-24T06:00:04.479762"
+      "verificado_en": "2026-12-24T08:00:04.267317"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-24T07:54:54.646274",
+        "ultimo_heartbeat": "2026-12-24T07:59:47.625953",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -75853,7 +75869,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-24T07:51:47.170731"
+        "actualizado_en": "2026-12-24T07:55:44.902709"
       },
       "mantenimiento": {
         "ok": true,
@@ -75867,13 +75883,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "977 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
-        "actualizado_en": "2026-12-24T07:53:09.973024"
+        "mensaje": "978 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB.",
+        "actualizado_en": "2026-12-24T07:57:37.561314"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-24T07:50:03.157060"
+        "actualizado_en": "2026-12-24T08:00:04.710763"
       },
       "planilla": {
         "ok": true,
@@ -75889,7 +75905,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-24T07:54:28"
+        "actualizado_en": "2026-12-24T07:59:29"
       }
     }
   }

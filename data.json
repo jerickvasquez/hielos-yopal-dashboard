@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-24T11:30:10.694822",
-  "generado_en_epoch": 1798129810,
+  "generado_en": "2026-12-24T11:40:10.624404",
+  "generado_en_epoch": 1798130410,
   "dias": [
     {
       "fecha": "2026-12-24",
@@ -10,7 +10,7 @@
         {
           "canal": "1",
           "clase": "bloque_grande",
-          "unidades": 52
+          "unidades": 56
         },
         {
           "canal": "1",
@@ -20,7 +20,7 @@
         {
           "canal": "1",
           "clase": "sin_identificar",
-          "unidades": 16
+          "unidades": 12
         }
       ],
       "despachos": [
@@ -306,16 +306,16 @@
         },
         {
           "hora": "2026-12-24T11:28:17.003060",
-          "clase": "sin_identificar",
-          "planta": "desconocida",
+          "clase": "bloque_grande",
+          "planta": "4",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_y_forma",
           "planta_deducida": false,
-          "planta_fuente": null,
-          "gap_anterior_seg": 4213.3,
+          "planta_fuente": "color",
+          "gap_anterior_seg": 373.8,
           "gap_sospechoso": false
         }
       ],
@@ -332,21 +332,21 @@
         },
         {
           "planta": "4",
-          "despachos": 13,
-          "bloques": 52
+          "despachos": 14,
+          "bloques": 56
         },
         {
           "planta": "desconocida",
-          "despachos": 4,
-          "bloques": 16
+          "despachos": 3,
+          "bloques": 12
         }
       ],
       "por_clase": [
         {
           "clase": "bloque_grande",
           "etiqueta": "Grande",
-          "despachos": 13,
-          "bloques": 52
+          "despachos": 14,
+          "bloques": 56
         },
         {
           "clase": "bloque_pequeno",
@@ -357,8 +357,8 @@
         {
           "clase": "sin_identificar",
           "etiqueta": "Sin identificar",
-          "despachos": 4,
-          "bloques": 16
+          "despachos": 3,
+          "bloques": 12
         }
       ],
       "anomalia": {
@@ -366,8 +366,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 330,
-        "minutos_esperados": 330,
+        "minutos_cubiertos": 340,
+        "minutos_esperados": 340,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -76155,8 +76155,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-24T11:30:10.277312",
-        "fraccion_baja_confianza_reciente": 0.225
+        "ultimo_heartbeat": "2026-12-24T11:39:48.128520",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -76176,7 +76176,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-24T11:28:38.899102"
+        "actualizado_en": "2026-12-24T11:30:19.349135"
       },
       "mantenimiento": {
         "ok": true,
@@ -76190,13 +76190,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "973 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
-        "actualizado_en": "2026-12-24T11:24:11.869257"
+        "mensaje": "973 clips disponibles en la pagina (0 nuevos). Espacio: 9.0 de 9 GB.",
+        "actualizado_en": "2026-12-24T11:40:09.128426"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-24T11:30:04.076336"
+        "actualizado_en": "2026-12-24T11:40:04.024655"
       },
       "planilla": {
         "ok": true,
@@ -76212,7 +76212,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-24T11:30:06"
+        "actualizado_en": "2026-12-24T11:40:06"
       }
     }
   }

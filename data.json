@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-26T10:10:09.669342",
-  "generado_en_epoch": 1798297809,
+  "generado_en": "2026-12-26T11:13:01.139842",
+  "generado_en_epoch": 1798301581,
   "dias": [
     {
       "fecha": "2026-12-26",
@@ -238,10 +238,16 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 250,
-        "minutos_esperados": 250,
-        "porcentaje": 100.0,
-        "huecos": []
+        "minutos_cubiertos": 257,
+        "minutos_esperados": 312,
+        "porcentaje": 82.4,
+        "huecos": [
+          {
+            "inicio": "10:17",
+            "fin": "11:12",
+            "minutos": 55
+          }
+        ]
       },
       "validacion": {
         "estado": "sin_registro",
@@ -77264,9 +77270,9 @@
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
-        "ok": true,
-        "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-26T10:09:42.106886",
+        "ok": false,
+        "mensaje": "Heartbeat viejo (3374s).",
+        "ultimo_heartbeat": "2026-12-26T10:16:47.504353",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -77287,7 +77293,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-26T10:03:08.473485"
+        "actualizado_en": "2026-12-26T10:10:18.362646"
       },
       "mantenimiento": {
         "ok": true,
@@ -77307,7 +77313,7 @@
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-26T10:10:02.935858"
+        "actualizado_en": "2026-12-26T11:12:17.568892"
       },
       "planilla": {
         "ok": true,
@@ -77320,10 +77326,10 @@
         "actualizado_en": "2026-12-25T23:03:15.779803"
       },
       "camara": {
-        "ok": true,
-        "mensaje": "La cámara está en su sitio y se ve bien.",
+        "ok": null,
+        "mensaje": "Sin revisión reciente de la cámara (el conteo en vivo no está corriendo).",
         "etiqueta": null,
-        "actualizado_en": "2026-12-26T10:08:45"
+        "actualizado_en": "2026-12-26T10:13:46"
       }
     }
   }

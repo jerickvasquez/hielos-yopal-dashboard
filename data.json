@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-26T11:52:13.659766",
-  "generado_en_epoch": 1798303933,
+  "generado_en": "2026-12-26T12:00:12.618607",
+  "generado_en_epoch": 1798304412,
   "dias": [
     {
       "fecha": "2026-12-26",
@@ -206,10 +206,10 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_sin_confirmar",
           "planta_deducida": false,
           "planta_fuente": null,
           "gap_anterior_seg": 8579.8,
@@ -252,9 +252,9 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 296,
-        "minutos_esperados": 352,
-        "porcentaje": 84.1,
+        "minutos_cubiertos": 305,
+        "minutos_esperados": 360,
+        "porcentaje": 84.7,
         "huecos": [
           {
             "inicio": "10:17",
@@ -77281,16 +77281,16 @@
   ],
   "estado": {
     "dvr": {
-      "ok": true,
-      "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-26T10:00:04.341052"
+      "ok": false,
+      "mensaje": "ATENCION: la grabacion del DVR estaba APAGADA y se reactivo automaticamente (Enable=True, franjas activas 8/8). Alguien con acceso de admin la desactivo -- revisar el equipo.",
+      "verificado_en": "2026-12-26T12:00:04.694030"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-26T11:51:59.931332",
+        "ultimo_heartbeat": "2026-12-26T12:00:05.202275",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -77311,7 +77311,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-26T11:50:18.040404"
+        "actualizado_en": "2026-12-26T11:52:21.613163"
       },
       "mantenimiento": {
         "ok": true,
@@ -77325,13 +77325,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "984 clips disponibles en la pagina (0 nuevos). Espacio: 9.0 de 9 GB.",
-        "actualizado_en": "2026-12-26T11:40:06.927211"
+        "mensaje": "985 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB.",
+        "actualizado_en": "2026-12-26T11:53:35.472633"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-26T11:50:02.969443"
+        "actualizado_en": "2026-12-26T12:00:04.879723"
       },
       "planilla": {
         "ok": true,
@@ -77347,7 +77347,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-26T11:48:04"
+        "actualizado_en": "2026-12-26T11:58:05"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-25T21:20:10.430636",
-  "generado_en_epoch": 1798251610,
+  "generado_en": "2026-12-25T21:20:32.932050",
+  "generado_en_epoch": 1798251632,
   "dias": [
     {
       "fecha": "2026-12-25",
@@ -11,6 +11,11 @@
           "canal": "1",
           "clase": "bloque_pequeno",
           "unidades": 80
+        },
+        {
+          "canal": "1",
+          "clase": "sin_identificar",
+          "unidades": 4
         }
       ],
       "despachos": [
@@ -293,6 +298,20 @@
           "planta_fuente": "color",
           "gap_anterior_seg": 14515.5,
           "gap_sospechoso": false
+        },
+        {
+          "hora": "2026-12-25T21:20:17.827400",
+          "clase": "sin_identificar",
+          "planta": "desconocida",
+          "bloques": 4,
+          "evidencia": false,
+          "por_revisar": false,
+          "motivo_revision": null,
+          "tamano": "sin_dato",
+          "planta_deducida": false,
+          "planta_fuente": null,
+          "gap_anterior_seg": null,
+          "gap_sospechoso": false
         }
       ],
       "por_planta": [
@@ -313,8 +332,8 @@
         },
         {
           "planta": "desconocida",
-          "despachos": 4,
-          "bloques": 16
+          "despachos": 5,
+          "bloques": 20
         }
       ],
       "por_clase": [
@@ -323,6 +342,12 @@
           "etiqueta": "Pequeño",
           "despachos": 20,
           "bloques": 80
+        },
+        {
+          "clase": "sin_identificar",
+          "etiqueta": "Sin identificar",
+          "despachos": 1,
+          "bloques": 4
         }
       ],
       "anomalia": {
@@ -76581,7 +76606,7 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 558.2,
+        "libre_gb": 558.1,
         "total_gb": 984.1,
         "mensaje": "558 GB libres de 984 GB."
       },
@@ -76589,7 +76614,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-25T21:10:17.955586"
+        "actualizado_en": "2026-12-25T21:20:18.827680"
       },
       "mantenimiento": {
         "ok": true,
@@ -76599,7 +76624,7 @@
       "informes": {
         "ok": true,
         "mensaje": "Informe(s) 2026-12-24, 2026-12-25 publicados; 90 informes disponibles para descargar.",
-        "actualizado_en": "2026-12-25T20:20:26.815317"
+        "actualizado_en": "2026-12-25T21:20:26.362199"
       },
       "clips": {
         "ok": true,

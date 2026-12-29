@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-29T11:54:34.301623",
-  "generado_en_epoch": 1798563274,
+  "generado_en": "2026-12-29T12:00:17.313284",
+  "generado_en_epoch": 1798563617,
   "dias": [
     {
       "fecha": "2026-12-29",
@@ -267,10 +267,10 @@
           "clase": "sin_identificar",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "color_sin_confirmar",
           "planta_deducida": false,
           "planta_fuente": null,
           "gap_anterior_seg": 754.9,
@@ -324,8 +324,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 355,
-        "minutos_esperados": 354,
+        "minutos_cubiertos": 360,
+        "minutos_esperados": 360,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -79321,14 +79321,14 @@
     "dvr": {
       "ok": true,
       "mensaje": "OK: 192.168.1.24:37777 alcanzable. Grabacion activa.",
-      "verificado_en": "2026-12-29T10:00:04.202690"
+      "verificado_en": "2026-12-29T12:00:04.294556"
     },
     "conteo_en_vivo": [
       {
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-29T11:54:14.579554",
+        "ultimo_heartbeat": "2026-12-29T11:59:48.315102",
         "fraccion_baja_confianza_reciente": 0.0
       }
     ],
@@ -79341,15 +79341,15 @@
     "sistema": {
       "disco": {
         "ok": true,
-        "libre_gb": 537.5,
+        "libre_gb": 537.4,
         "total_gb": 984.1,
-        "mensaje": "538 GB libres de 984 GB."
+        "mensaje": "537 GB libres de 984 GB."
       },
       "publicacion": {
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-29T11:50:18.796994"
+        "actualizado_en": "2026-12-29T11:54:42.532761"
       },
       "mantenimiento": {
         "ok": true,
@@ -79363,13 +79363,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "1002 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB.",
-        "actualizado_en": "2026-12-29T11:43:30.559471"
+        "mensaje": "1002 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB; 1 videos viejos salieron de la pagina por espacio (siguen en el servidor).",
+        "actualizado_en": "2026-12-29T11:56:07.967281"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-29T11:50:03.637050"
+        "actualizado_en": "2026-12-29T12:00:04.778856"
       },
       "planilla": {
         "ok": true,
@@ -79385,7 +79385,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-29T11:49:24"
+        "actualizado_en": "2026-12-29T11:59:42"
       }
     }
   }

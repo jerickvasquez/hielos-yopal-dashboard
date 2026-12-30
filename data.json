@@ -1,6 +1,6 @@
 {
-  "generado_en": "2026-12-30T08:20:34.493967",
-  "generado_en_epoch": 1798636834,
+  "generado_en": "2026-12-30T08:30:10.032663",
+  "generado_en_epoch": 1798637410,
   "dias": [
     {
       "fecha": "2026-12-30",
@@ -9,20 +9,20 @@
       "consolidado": [
         {
           "canal": "1",
-          "clase": "sin_identificar",
+          "clase": "bloque_pequeno",
           "unidades": 4
         }
       ],
       "despachos": [
         {
           "hora": "2026-12-30T08:19:51.177154",
-          "clase": "sin_identificar",
+          "clase": "bloque_pequeno",
           "planta": "desconocida",
           "bloques": 4,
-          "evidencia": false,
+          "evidencia": true,
           "por_revisar": false,
           "motivo_revision": null,
-          "tamano": "sin_dato",
+          "tamano": "solo_forma",
           "planta_deducida": false,
           "planta_fuente": null,
           "gap_anterior_seg": null,
@@ -38,8 +38,8 @@
       ],
       "por_clase": [
         {
-          "clase": "sin_identificar",
-          "etiqueta": "Sin identificar",
+          "clase": "bloque_pequeno",
+          "etiqueta": "Pequeño",
           "despachos": 1,
           "bloques": 4
         }
@@ -49,8 +49,8 @@
         "motivo": "El dia sigue en curso: se compara cuando termine."
       },
       "cobertura": {
-        "minutos_cubiertos": 141,
-        "minutos_esperados": 140,
+        "minutos_cubiertos": 150,
+        "minutos_esperados": 150,
         "porcentaje": 100.0,
         "huecos": []
       },
@@ -79825,8 +79825,8 @@
         "planta": "desconocida",
         "ok": true,
         "mensaje": "Operando normal.",
-        "ultimo_heartbeat": "2026-12-30T08:20:13.980682",
-        "fraccion_baja_confianza_reciente": 0.01
+        "ultimo_heartbeat": "2026-12-30T08:29:50.698129",
+        "fraccion_baja_confianza_reciente": 0.0
       }
     ],
     "procesamiento_diario": {
@@ -79846,7 +79846,7 @@
         "ok": true,
         "mensaje": "Publicando normal. El token de GitHub no tiene vencimiento.",
         "dias_token": null,
-        "actualizado_en": "2026-12-30T08:20:19.398699"
+        "actualizado_en": "2026-12-30T08:20:42.410553"
       },
       "mantenimiento": {
         "ok": true,
@@ -79860,13 +79860,13 @@
       },
       "clips": {
         "ok": true,
-        "mensaje": "1007 clips disponibles en la pagina (0 nuevos). Espacio: 9.0 de 9 GB.",
-        "actualizado_en": "2026-12-30T07:40:07.661266"
+        "mensaje": "1008 clips disponibles en la pagina (1 nuevos). Espacio: 9.0 de 9 GB.",
+        "actualizado_en": "2026-12-30T08:21:40.603310"
       },
       "vigia": {
         "ok": true,
         "mensaje": "Vigia de actividad corriendo.",
-        "actualizado_en": "2026-12-30T08:20:03.760299"
+        "actualizado_en": "2026-12-30T08:30:03.026210"
       },
       "planilla": {
         "ok": true,
@@ -79882,7 +79882,7 @@
         "ok": true,
         "mensaje": "La cámara está en su sitio y se ve bien.",
         "etiqueta": null,
-        "actualizado_en": "2026-12-30T08:16:27"
+        "actualizado_en": "2026-12-30T08:26:28"
       }
     }
   }
